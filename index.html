@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quatsch-Detektiv</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fdfbf7;
+      --card: #ffffff;
+      --text: #1f2937;
+      --silbe-blau: #1d4ed8;
+      --silbe-rot: #b91c1c;
+      --gruen: #15803d;
+      --gruen-hell: #dcfce7;
+      --lila: #7e22ce;
+      --lila-hell: #f3e8ff;
+      --hinweis-bg: #fef3c7;
+      --hinweis-text: #92400e;
+      --leicht-bg: #fef9c3;
+      --leicht-text: #854d0e;
+      --profi-bg: #dbeafe;
+      --profi-text: #1e40af;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Andika", "Verdana", sans-serif;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 740px;
+      background: var(--card);
+      border-radius: 24px;
+      padding: 1.75rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .sterne {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+
+    .tools {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filterbar {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+    }
+
+    .tool-btn {
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: 12px;
+      border: 2px solid #d1d5db;
+      background: #f9fafb;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .tool-btn.aktiv {
+      border-color: var(--silbe-blau);
+      background: #eff6ff;
+      font-weight: 700;
+    }
+
+    .stufe-badge {
+      display: inline-block;
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .stufe-badge.leicht {
+      background: var(--leicht-bg);
+      color: var(--leicht-text);
+    }
+
+    .stufe-badge.profi {
+      background: var(--profi-bg);
+      color: var(--profi-text);
+    }
+
+    .bild {
+      font-size: clamp(4.5rem, 12vw, 6.5rem);
+      line-height: 1.1;
+      margin: 0.35rem 0 1rem;
+      user-select: none;
+    }
+
+    .satz {
+      font-size: clamp(1.65rem, 4.4vw, 2.35rem);
+      line-height: 1.65;
+      letter-spacing: 0.04em;
+      word-spacing: 0.16em;
+      margin: 0.75rem 0 1.75rem;
+      min-height: 4.5rem;
+    }
+
+    .satz.leicht-text {
+      font-size: clamp(2.1rem, 5.5vw, 3rem);
+    }
+
+    .silbe-blau { color: var(--silbe-blau); }
+    .silbe-rot  { color: var(--silbe-rot); }
+
+    .antworten {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .wahl-btn {
+      font-family: inherit;
+      font-size: clamp(1.3rem, 3.5vw, 1.65rem);
+      font-weight: 700;
+      min-height: 76px;
+      padding: 1rem;
+      border-radius: 18px;
+      border: 3px solid transparent;
+      cursor: pointer;
+      transition: transform 0.1s ease;
+    }
+
+    .wahl-btn:active { transform: scale(0.97); }
+
+    .btn-stimmt {
+      background: var(--gruen-hell);
+      color: var(--gruen);
+      border-color: var(--gruen);
+    }
+
+    .btn-quatsch {
+      background: var(--lila-hell);
+      color: var(--lila);
+      border-color: var(--lila);
+    }
+
+    .feedback {
+      margin-top: 1.4rem;
+      padding: 1rem 1.25rem;
+      border-radius: 16px;
+      font-size: 1.25rem;
+      line-height: 1.5;
+      display: none;
+    }
+
+    .feedback.richtig {
+      display: block;
+      background: var(--gruen-hell);
+      color: #14532d;
+    }
+
+    .feedback.nochmal {
+      display: block;
+      background: var(--hinweis-bg);
+      color: var(--hinweis-text);
+    }
+
+    .weiter-btn {
+      margin-top: 1.25rem;
+      font-family: inherit;
+      font-size: 1.3rem;
+      font-weight: 700;
+      padding: 0.9rem 2rem;
+      border-radius: 16px;
+      border: none;
+      background: #1d4ed8;
+      color: #ffffff;
+      cursor: pointer;
+      display: none;
+    }
+
+    .weiter-btn.sichtbar { display: inline-block; }
+
+    @media (max-width: 520px) {
+      .antworten { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <div class="topbar">
+      <div class="sterne" id="sterne">⭐ 0 / 0</div>
+      <div class="tools">
+        <button class="tool-btn aktiv" id="silbenBtn" type="button">Silben-Farben: AN</button>
+        <button class="tool-btn" id="vorlesenBtn" type="button">🔊 Vorlesen</button>
+      </div>
+    </div>
+
+    <div class="filterbar" role="group" aria-label="Schwierigkeit wählen">
+      <button class="tool-btn aktiv" data-filter="alle" type="button">🎲 Alle (30)</button>
+      <button class="tool-btn" data-filter="leicht" type="button">🐣 Leicht (15)</button>
+      <button class="tool-btn" data-filter="profi" type="button">🔍 Profi (15)</button>
+    </div>
+
+    <div class="stufe-badge" id="stufeBadge"></div>
+    <div class="bild" id="bild" aria-hidden="true"></div>
+    <div class="satz" id="satz"></div>
+
+    <div class="antworten" id="antworten">
+      <button class="wahl-btn btn-stimmt" id="btnStimmt" type="button">✅ Stimmt!</button>
+      <button class="wahl-btn btn-quatsch" id="btnQuatsch" type="button">🤪 Quatsch!</button>
+    </div>
+
+    <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+    <button class="weiter-btn" id="weiterBtn" type="button">Nächste Karte ➡️</button>
+  </main>
+
+  <script>
+    // Silben einfach mit "|" trennen
+    const AUFGABEN = [
+      // --- 15 KARTEN LEICHT (Erstleser-Start, 2 kurze Wörter) ---
+      {
+        stufe: "leicht",
+        bild: "🐱",
+        satz: "Ei|ne Kat|ze.",
+        stimmt: true,
+        aufloesung: "Ja! Das ist ei|ne Kat|ze."
+      },
+      {
+        stufe: "leicht",
+        bild: "🐶",
+        satz: "Ein Wal.",
+        stimmt: false,
+        aufloesung: "Quatsch! Das ist ein Hund."
+      },
+      {
+        stufe: "leicht",
+        bild: "🚌",
+        satz: "Ein Bus.",
+        stimmt: true,
+        aufloesung: "Ge|nau! Das ist ein Bus."
+      },
+      {
+        stufe: "leicht",
+        bild: "🍌",
+        satz: "Ein Hut.",
+        stimmt: false,
+        aufloesung: "Quatsch! Das ist ei|ne Ba|na|ne."
+      },
+      {
+        stufe: "leicht",
+        bild: "☀️",
+        satz: "Die Son|ne.",
+        stimmt: true,
+        aufloesung: "Rich|tig! Das ist die Son|ne."
+      },
+      {
+        stufe: "leicht",
+        bild: "🚗",
+        satz: "Ein Eis.",
+        stimmt: false,
+        aufloesung: "Quatsch! Das ist ein Au|to."
+      },
+      {
+        stufe: "leicht",
+        bild: "🐄",
+        satz: "Ei|ne Kuh.",
+        stimmt: true,
+        aufloesung: "Muh! Das stimmt."
+      },
+      {
+        stufe: "leicht",
+        bild: "⚽",
+        satz: "Ein Boot.",
+        stimmt: false,
+        aufloesung: "Quatsch! Das ist ein Ball."
+      },
+      {
+        stufe: "leicht",
+        bild: "🦁",
+        satz: "Der Lö|we.",
+        stimmt: true,
+        aufloesung: "Roar! Ge|nau rich|tig."
+      },
+      {
+        stufe: "leicht",
+        bild: "🐸",
+        satz: "Ein Bett.",
+        stimmt: false,
+        aufloesung: "Quatsch! Das ist ein Frosch."
+      },
+      {
+        stufe: "leicht",
+        bild: "🍎",
+        satz: "Ein Ap|fel.",
+        stimmt: true,
+        aufloesung: "Le|cker! Das stimmt."
+      },
+      {
+        stufe: "leicht",
+        bild: "🐟",
+        satz: "Ein Bär.",
+        stimmt: false,
+        aufloesung: "Quatsch! Das ist ein Fisch."
+      },
+      {
+        stufe: "leicht",
+        bild: "🏠",
+        satz: "Ein Haus.",
+        stimmt: true,
+        aufloesung: "Su|per! Das ist ein Haus."
+      },
+      {
+        stufe: "leicht",
+        bild: "🌙",
+        satz: "Ei|ne Na|se.",
+        stimmt: false,
+        aufloesung: "Quatsch! Das ist der Mond."
+      },
+      {
+        stufe: "leicht",
+        bild: "🐷",
+        satz: "Das So|fa.",
+        stimmt: false,
+        aufloesung: "Quatsch! Das ist ein Schwein."
+      },
+
+      // --- 15 KARTEN PROFI (Kurze Sätze) ---
+      {
+        stufe: "profi",
+        bild: "🚗",
+        satz: "Das ro|te Au|to fährt auf der Stra|ße.",
+        stimmt: true,
+        aufloesung: "Ge|nau! Au|tos fah|ren auf der Stra|ße."
+      },
+      {
+        stufe: "profi",
+        bild: "🐶",
+        satz: "Der klei|ne Hund fliegt ü|ber das Haus.",
+        stimmt: false,
+        aufloesung: "Was für ein Quatsch! Hun|de kön|nen nicht flie|gen."
+      },
+      {
+        stufe: "profi",
+        bild: "🍌",
+        satz: "Ei|ne Ba|na|ne ist gelb und krumm.",
+        stimmt: true,
+        aufloesung: "Rich|tig! Das stimmt ge|nau."
+      },
+      {
+        stufe: "profi",
+        bild: "🐘",
+        satz: "Der E|le|fant schläft in ei|ner Tas|se.",
+        stimmt: false,
+        aufloesung: "Quatsch! Ein E|le|fant ist viel zu groß für ei|ne Tas|se."
+      },
+      {
+        stufe: "profi",
+        bild: "🏴‍☠️",
+        satz: "Der Pi|rat sucht ei|nen gol|de|nen Schatz.",
+        stimmt: true,
+        aufloesung: "A|hoi! Das stimmt."
+      },
+      {
+        stufe: "profi",
+        bild: "🚒",
+        satz: "Die Feu|er|wehr löscht Feu|er mit Kä|se.",
+        stimmt: false,
+        aufloesung: "I|gitt, Quatsch! Die Feu|er|wehr löscht mit Was|ser."
+      },
+      {
+        stufe: "profi",
+        bild: "🐸",
+        satz: "Der grü|ne Frosch sitzt am Teich.",
+        stimmt: true,
+        aufloesung: "Quak! Ge|nau rich|tig."
+      },
+      {
+        stufe: "profi",
+        bild: "🍕",
+        satz: "Die Piz|za schwimmt im kal|ten Meer.",
+        stimmt: false,
+        aufloesung: "Quatsch! Ei|ne Piz|za ge|hört auf den Tel|ler."
+      },
+      {
+        stufe: "profi",
+        bild: "🚀",
+        satz: "Die Ra|ke|te fliegt hoch in das All.",
+        stimmt: true,
+        aufloesung: "Su|per! Ab zu den Ster|nen."
+      },
+      {
+        stufe: "profi",
+        bild: "🐱",
+        satz: "Die Kat|ze fährt mit dem Bus zur Schu|le.",
+        stimmt: false,
+        aufloesung: "Lus|ti|ger Quatsch! Kat|zen ge|hen nicht zur Schu|le."
+      },
+      {
+        stufe: "profi",
+        bild: "🏎️",
+        satz: "Das Renn|au|to fährt sehr schnell.",
+        stimmt: true,
+        aufloesung: "Wroom! Ein Renn|au|to ist su|per|schnell."
+      },
+      {
+        stufe: "profi",
+        bild: "🦖",
+        satz: "Der Di|no isst ger|ne Erd|beer|eis.",
+        stimmt: false,
+        aufloesung: "Quatsch! Di|nos gibt es heu|te gar nicht mehr."
+      },
+      {
+        stufe: "profi",
+        bild: "🚂",
+        satz: "Der Zug fährt auf ei|ser|nen Schie|nen.",
+        stimmt: true,
+        aufloesung: "Tu|tuut! Ge|nau rich|tig."
+      },
+      {
+        stufe: "profi",
+        bild: "🐧",
+        satz: "Der Pin|gu|in baut ein Nest im Baum.",
+        stimmt: false,
+        aufloesung: "Quatsch! Pin|gu|i|ne kön|nen nicht auf Bäu|me flie|gen."
+      },
+      {
+        stufe: "profi",
+        bild: "🦉",
+        satz: "Die Eu|le ist in der Nacht wach.",
+        stimmt: true,
+        aufloesung: "Schu|hu! Eu|len schla|fen am Tag."
+      }
+    ];
+
+    let karten = [];
+    let index = 0;
+    let geloest = 0;
+    let silbenAn = true;
+    let aktiverFilter = "alle";
+    let karteFertig = false;
+
+    const elStufe = document.getElementById("stufeBadge");
+    const elBild = document.getElementById("bild");
+    const elSatz = document.getElementById("satz");
+    const elSterne = document.getElementById("sterne");
+    const elFeedback = document.getElementById("feedback");
+    const elWeiter = document.getElementById("weiterBtn");
+    const elAntworten = document.getElementById("antworten");
+    const elSilbenBtn = document.getElementById("silbenBtn");
+    const elVorlesenBtn = document.getElementById("vorlesenBtn");
+    const filterBtns = document.querySelectorAll("[data-filter]");
+
+    function mischen(liste) {
+      const kopie = [...liste];
+      for (let i = kopie.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [kopie[i], kopie[j]] = [kopie[j], kopie[i]];
+      }
+      return kopie;
+    }
+
+    function renderSilbenText(container, text) {
+      container.textContent = "";
+      const woerter = text.split(" ");
+
+      woerter.forEach((wort, wIdx) => {
+        const silben = wort.split("|");
+        silben.forEach((silbe, sIdx) => {
+          const span = document.createElement("span");
+          span.textContent = silbe;
+          if (silbenAn && silben.length > 1) {
+            span.className = sIdx % 2 === 0 ? "silbe-blau" : "silbe-rot";
+          }
+          container.appendChild(span);
+        });
+        if (wIdx < woerter.length - 1) {
+          container.appendChild(document.createTextNode(" "));
+        }
+      });
+    }
+
+    function zeigeKarte() {
+      karteFertig = false;
+      elFeedback.className = "feedback";
+      elFeedback.textContent = "";
+      elWeiter.classList.remove("sichtbar");
+      elAntworten.style.display = "grid";
+
+      const aktuell = karten[index];
+      const istLeicht = aktuell.stufe === "leicht";
+
+      elStufe.style.display = "inline-block";
+      elStufe.className = `stufe-badge ${istLeicht ? "leicht" : "profi"}`;
+      elStufe.textContent = istLeicht ? "🐣 Leicht" : "🔍 Profi";
+
+      elSatz.classList.toggle("leicht-text", istLeicht);
+      elBild.textContent = aktuell.bild;
+      renderSilbenText(elSatz, aktuell.satz);
+      elSterne.textContent = `⭐ ${geloest} / ${karten.length}`;
+    }
+
+    function pruefe(auswahlStimmt) {
+      if (karteFertig) return;
+      const aktuell = karten[index];
+
+      if (auswahlStimmt === aktuell.stimmt) {
+        karteFertig = true;
+        geloest += 1;
+        elSterne.textContent = `⭐ ${geloest} / ${karten.length}`;
+        elFeedback.className = "feedback richtig";
+        renderSilbenText(elFeedback, "🌟 " + aktuell.aufloesung);
+        elWeiter.textContent =
+          index < karten.length - 1 ? "Nächste Karte ➡️" : "Ergebnis ansehen 🏆";
+        elWeiter.classList.add("sichtbar");
+      } else {
+        elFeedback.className = "feedback nochmal";
+        renderSilbenText(elFeedback, "Hmm, lies noch ein|mal ganz ge|nau!");
+      }
+    }
+
+    function zeigeEnde() {
+      elStufe.style.display = "none";
+      elSatz.classList.remove("leicht-text");
+      elBild.textContent = "🏆";
+      renderSilbenText(elSatz, "Su|per ge|macht, Quatsch-De|tek|ti|ve!");
+      elAntworten.style.display = "none";
+      elFeedback.className = "feedback richtig";
+      renderSilbenText(elFeedback, `Ihr habt al|le ${karten.length} Kar|ten ge|löst.`);
+      elWeiter.textContent = "🔄 Nochmal spielen";
+      elWeiter.classList.add("sichtbar");
+    }
+
+    function starteRunde() {
+      const auswahl =
+        aktiverFilter === "alle"
+          ? AUFGABEN
+          : AUFGABEN.filter((k) => k.stufe === aktiverFilter);
+      karten = mischen(auswahl);
+      index = 0;
+      geloest = 0;
+      zeigeKarte();
+    }
+
+    document.getElementById("btnStimmt").addEventListener("click", () => pruefe(true));
+    document.getElementById("btnQuatsch").addEventListener("click", () => pruefe(false));
+
+    elWeiter.addEventListener("click", () => {
+      if (index >= karten.length) {
+        starteRunde();
+        return;
+      }
+      index += 1;
+      if (index < karten.length) {
+        zeigeKarte();
+      } else {
+        zeigeEnde();
+      }
+    });
+
+    elSilbenBtn.addEventListener("click", () => {
+      silbenAn = !silbenAn;
+      elSilbenBtn.textContent = `Silben-Farben: ${silbenAn ? "AN" : "AUS"}`;
+      elSilbenBtn.classList.toggle("aktiv", silbenAn);
+      if (index < karten.length) {
+        renderSilbenText(elSatz, karten[index].satz);
+      }
+    });
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        aktiverFilter = btn.dataset.filter;
+        filterBtns.forEach((b) => b.classList.toggle("aktiv", b === btn));
+        starteRunde();
+      });
+    });
+
+    if ("speechSynthesis" in window) {
+      elVorlesenBtn.addEventListener("click", () => {
+        if (index >= karten.length) return;
+        window.speechSynthesis.cancel();
+        const klarText = karten[index].satz.replaceAll("|", "");
+        const aussprache = new SpeechSynthesisUtterance(klarText);
+        aussprache.lang = "de-DE";
+        aussprache.rate = 0.82;
+        window.speechSynthesis.speak(aussprache);
+      });
+    } else {
+      elVorlesenBtn.style.display = "none";
+    }
+
+    starteRunde();
+  </script>
+</body>
+</html>
