@@ -12,6 +12,7 @@
       --bg: #fdfbf7;
       --card: #ffffff;
       --text: #1f2937;
+      --muted: #6b7280;
       --silbe-blau: #1d4ed8;
       --silbe-rot: #b91c1c;
       --gruen: #15803d;
@@ -137,7 +138,7 @@
     }
 
     .silbe-blau { color: var(--silbe-blau); }
-    .silbe-rot  { color: var(--silbe-rot); }
+    .silbe-rot { color: var(--silbe-rot); }
 
     .antworten {
       display: grid;
@@ -208,6 +209,35 @@
 
     .weiter-btn.sichtbar { display: inline-block; }
 
+    .statuszeile {
+      margin-top: 1.5rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid #e5e7eb;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .reset-btn {
+      font-family: inherit;
+      font-size: 0.85rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .reset-btn:hover {
+      background: #f3f4f6;
+      color: var(--text);
+    }
+
     @media (max-width: 520px) {
       .antworten { grid-template-columns: 1fr; }
     }
@@ -224,248 +254,41 @@
     </div>
 
     <div class="filterbar" role="group" aria-label="Schwierigkeit wählen">
-      <button class="tool-btn aktiv" data-filter="alle" type="button">🎲 Alle (30)</button>
-      <button class="tool-btn" data-filter="leicht" type="button">🐣 Leicht (15)</button>
-      <button class="tool-btn" data-filter="profi" type="button">🔍 Profi (15)</button>
+      <button class="tool-btn aktiv" data-filter="alle" type="button">🎲 Alle</button>
+      <button class="tool-btn" data-filter="leicht" type="button">🐣 Leicht</button>
+      <button class="tool-btn" data-filter="profi" type="button">🔍 Profi</button>
     </div>
 
-    <div class="stufe-badge" id="stufeBadge"></div>
-    <div class="bild" id="bild" aria-hidden="true"></div>
-    <div class="satz" id="satz"></div>
+    <div class="stufe-badge" id="stufeBadge" style="display: none;"></div>
+    <div class="bild" id="bild" aria-hidden="true">⏳</div>
+    <div class="satz" id="satz">Lade Karten...</div>
 
-    <div class="antworten" id="antworten">
+    <div class="antworten" id="antworten" style="display: none;">
       <button class="wahl-btn btn-stimmt" id="btnStimmt" type="button">✅ Stimmt!</button>
       <button class="wahl-btn btn-quatsch" id="btnQuatsch" type="button">🤪 Quatsch!</button>
     </div>
 
     <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
     <button class="weiter-btn" id="weiterBtn" type="button">Nächste Karte ➡️</button>
+
+    <div class="statuszeile">
+      <span id="vorratInfo">Vorrat wird geladen...</span>
+      <button class="reset-btn" id="resetBtn" type="button">Fortschritt zurücksetzen</button>
+    </div>
   </main>
 
   <script>
-    // Silben einfach mit "|" trennen
-    const AUFGABEN = [
-      // --- 15 KARTEN LEICHT (Erstleser-Start, 2 kurze Wörter) ---
-      {
-        stufe: "leicht",
-        bild: "🐱",
-        satz: "Ei|ne Kat|ze.",
-        stimmt: true,
-        aufloesung: "Ja! Das ist ei|ne Kat|ze."
-      },
-      {
-        stufe: "leicht",
-        bild: "🐶",
-        satz: "Ein Wal.",
-        stimmt: false,
-        aufloesung: "Quatsch! Das ist ein Hund."
-      },
-      {
-        stufe: "leicht",
-        bild: "🚌",
-        satz: "Ein Bus.",
-        stimmt: true,
-        aufloesung: "Ge|nau! Das ist ein Bus."
-      },
-      {
-        stufe: "leicht",
-        bild: "🍌",
-        satz: "Ein Hut.",
-        stimmt: false,
-        aufloesung: "Quatsch! Das ist ei|ne Ba|na|ne."
-      },
-      {
-        stufe: "leicht",
-        bild: "☀️",
-        satz: "Die Son|ne.",
-        stimmt: true,
-        aufloesung: "Rich|tig! Das ist die Son|ne."
-      },
-      {
-        stufe: "leicht",
-        bild: "🚗",
-        satz: "Ein Eis.",
-        stimmt: false,
-        aufloesung: "Quatsch! Das ist ein Au|to."
-      },
-      {
-        stufe: "leicht",
-        bild: "🐄",
-        satz: "Ei|ne Kuh.",
-        stimmt: true,
-        aufloesung: "Muh! Das stimmt."
-      },
-      {
-        stufe: "leicht",
-        bild: "⚽",
-        satz: "Ein Boot.",
-        stimmt: false,
-        aufloesung: "Quatsch! Das ist ein Ball."
-      },
-      {
-        stufe: "leicht",
-        bild: "🦁",
-        satz: "Der Lö|we.",
-        stimmt: true,
-        aufloesung: "Roar! Ge|nau rich|tig."
-      },
-      {
-        stufe: "leicht",
-        bild: "🐸",
-        satz: "Ein Bett.",
-        stimmt: false,
-        aufloesung: "Quatsch! Das ist ein Frosch."
-      },
-      {
-        stufe: "leicht",
-        bild: "🍎",
-        satz: "Ein Ap|fel.",
-        stimmt: true,
-        aufloesung: "Le|cker! Das stimmt."
-      },
-      {
-        stufe: "leicht",
-        bild: "🐟",
-        satz: "Ein Bär.",
-        stimmt: false,
-        aufloesung: "Quatsch! Das ist ein Fisch."
-      },
-      {
-        stufe: "leicht",
-        bild: "🏠",
-        satz: "Ein Haus.",
-        stimmt: true,
-        aufloesung: "Su|per! Das ist ein Haus."
-      },
-      {
-        stufe: "leicht",
-        bild: "🌙",
-        satz: "Ei|ne Na|se.",
-        stimmt: false,
-        aufloesung: "Quatsch! Das ist der Mond."
-      },
-      {
-        stufe: "leicht",
-        bild: "🐷",
-        satz: "Das So|fa.",
-        stimmt: false,
-        aufloesung: "Quatsch! Das ist ein Schwein."
-      },
+    const RUNDEN_GROESSE = 10;
+    const STORAGE_KEY = "quatsch_detektiv_geloest_v1";
 
-      // --- 15 KARTEN PROFI (Kurze Sätze) ---
-      {
-        stufe: "profi",
-        bild: "🚗",
-        satz: "Das ro|te Au|to fährt auf der Stra|ße.",
-        stimmt: true,
-        aufloesung: "Ge|nau! Au|tos fah|ren auf der Stra|ße."
-      },
-      {
-        stufe: "profi",
-        bild: "🐶",
-        satz: "Der klei|ne Hund fliegt ü|ber das Haus.",
-        stimmt: false,
-        aufloesung: "Was für ein Quatsch! Hun|de kön|nen nicht flie|gen."
-      },
-      {
-        stufe: "profi",
-        bild: "🍌",
-        satz: "Ei|ne Ba|na|ne ist gelb und krumm.",
-        stimmt: true,
-        aufloesung: "Rich|tig! Das stimmt ge|nau."
-      },
-      {
-        stufe: "profi",
-        bild: "🐘",
-        satz: "Der E|le|fant schläft in ei|ner Tas|se.",
-        stimmt: false,
-        aufloesung: "Quatsch! Ein E|le|fant ist viel zu groß für ei|ne Tas|se."
-      },
-      {
-        stufe: "profi",
-        bild: "🏴‍☠️",
-        satz: "Der Pi|rat sucht ei|nen gol|de|nen Schatz.",
-        stimmt: true,
-        aufloesung: "A|hoi! Das stimmt."
-      },
-      {
-        stufe: "profi",
-        bild: "🚒",
-        satz: "Die Feu|er|wehr löscht Feu|er mit Kä|se.",
-        stimmt: false,
-        aufloesung: "I|gitt, Quatsch! Die Feu|er|wehr löscht mit Was|ser."
-      },
-      {
-        stufe: "profi",
-        bild: "🐸",
-        satz: "Der grü|ne Frosch sitzt am Teich.",
-        stimmt: true,
-        aufloesung: "Quak! Ge|nau rich|tig."
-      },
-      {
-        stufe: "profi",
-        bild: "🍕",
-        satz: "Die Piz|za schwimmt im kal|ten Meer.",
-        stimmt: false,
-        aufloesung: "Quatsch! Ei|ne Piz|za ge|hört auf den Tel|ler."
-      },
-      {
-        stufe: "profi",
-        bild: "🚀",
-        satz: "Die Ra|ke|te fliegt hoch in das All.",
-        stimmt: true,
-        aufloesung: "Su|per! Ab zu den Ster|nen."
-      },
-      {
-        stufe: "profi",
-        bild: "🐱",
-        satz: "Die Kat|ze fährt mit dem Bus zur Schu|le.",
-        stimmt: false,
-        aufloesung: "Lus|ti|ger Quatsch! Kat|zen ge|hen nicht zur Schu|le."
-      },
-      {
-        stufe: "profi",
-        bild: "🏎️",
-        satz: "Das Renn|au|to fährt sehr schnell.",
-        stimmt: true,
-        aufloesung: "Wroom! Ein Renn|au|to ist su|per|schnell."
-      },
-      {
-        stufe: "profi",
-        bild: "🦖",
-        satz: "Der Di|no isst ger|ne Erd|beer|eis.",
-        stimmt: false,
-        aufloesung: "Quatsch! Di|nos gibt es heu|te gar nicht mehr."
-      },
-      {
-        stufe: "profi",
-        bild: "🚂",
-        satz: "Der Zug fährt auf ei|ser|nen Schie|nen.",
-        stimmt: true,
-        aufloesung: "Tu|tuut! Ge|nau rich|tig."
-      },
-      {
-        stufe: "profi",
-        bild: "🐧",
-        satz: "Der Pin|gu|in baut ein Nest im Baum.",
-        stimmt: false,
-        aufloesung: "Quatsch! Pin|gu|i|ne kön|nen nicht auf Bäu|me flie|gen."
-      },
-      {
-        stufe: "profi",
-        bild: "🦉",
-        satz: "Die Eu|le ist in der Nacht wach.",
-        stimmt: true,
-        aufloesung: "Schu|hu! Eu|len schla|fen am Tag."
-      }
-    ];
-
+    let AUFGABEN = [];
     let karten = [];
     let index = 0;
-    let geloest = 0;
+    let geloestInRunde = 0;
     let silbenAn = true;
     let aktiverFilter = "alle";
     let karteFertig = false;
+    let geloesteIds = ladeGeloesteIds();
 
     const elStufe = document.getElementById("stufeBadge");
     const elBild = document.getElementById("bild");
@@ -476,7 +299,34 @@
     const elAntworten = document.getElementById("antworten");
     const elSilbenBtn = document.getElementById("silbenBtn");
     const elVorlesenBtn = document.getElementById("vorlesenBtn");
+    const elVorratInfo = document.getElementById("vorratInfo");
+    const elResetBtn = document.getElementById("resetBtn");
     const filterBtns = document.querySelectorAll("[data-filter]");
+
+    function ladeGeloesteIds() {
+      try {
+        const roh = window.localStorage.getItem(STORAGE_KEY);
+        if (!roh) return new Set();
+        const parsed = JSON.parse(roh);
+        return Array.isArray(parsed) ? new Set(parsed.filter((x) => typeof x === "string")) : new Set();
+      } catch (_) {
+        return new Set();
+      }
+    }
+
+    function speichereGeloesteIds() {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify([...geloesteIds]));
+      } catch (_) {
+        // Ignorieren, falls localStorage im Browser blockiert ist
+      }
+    }
+
+    function stoppeVorlesen() {
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+    }
 
     function mischen(liste) {
       const kopie = [...liste];
@@ -489,7 +339,7 @@
 
     function renderSilbenText(container, text) {
       container.textContent = "";
-      const woerter = text.split(" ");
+      const woerter = String(text).split(" ");
 
       woerter.forEach((wort, wIdx) => {
         const silben = wort.split("|");
@@ -507,7 +357,41 @@
       });
     }
 
+    function istValideKarte(k) {
+      return (
+        k &&
+        typeof k === "object" &&
+        typeof k.bild === "string" &&
+        typeof k.satz === "string" &&
+        typeof k.aufloesung === "string" &&
+        typeof k.stimmt === "boolean" &&
+        (k.stufe === "leicht" || k.stufe === "profi")
+      );
+    }
+
+    function aktualisiereFilterLabels() {
+      const anzahlAlle = AUFGABEN.length;
+      const anzahlLeicht = AUFGABEN.filter((k) => k.stufe === "leicht").length;
+      const anzahlProfi = AUFGABEN.filter((k) => k.stufe === "profi").length;
+
+      filterBtns.forEach((btn) => {
+        if (btn.dataset.filter === "alle") btn.textContent = `🎲 Alle (${anzahlAlle})`;
+        if (btn.dataset.filter === "leicht") btn.textContent = `🐣 Leicht (${anzahlLeicht})`;
+        if (btn.dataset.filter === "profi") btn.textContent = `🔍 Profi (${anzahlProfi})`;
+      });
+    }
+
+    function aktualisiereVorratInfo() {
+      const gefiltert =
+        aktiverFilter === "alle"
+          ? AUFGABEN
+          : AUFGABEN.filter((k) => k.stufe === aktiverFilter);
+      const geschafft = gefiltert.filter((k) => geloesteIds.has(k.id)).length;
+      elVorratInfo.textContent = `Schon geschafft: ${geschafft} von ${gefiltert.length} Karten`;
+    }
+
     function zeigeKarte() {
+      stoppeVorlesen();
       karteFertig = false;
       elFeedback.className = "feedback";
       elFeedback.textContent = "";
@@ -524,22 +408,27 @@
       elSatz.classList.toggle("leicht-text", istLeicht);
       elBild.textContent = aktuell.bild;
       renderSilbenText(elSatz, aktuell.satz);
-      elSterne.textContent = `⭐ ${geloest} / ${karten.length}`;
+      elSterne.textContent = `⭐ ${geloestInRunde} / ${karten.length}`;
+      aktualisiereVorratInfo();
     }
 
     function pruefe(auswahlStimmt) {
-      if (karteFertig) return;
+      if (karteFertig || index >= karten.length) return;
       const aktuell = karten[index];
 
       if (auswahlStimmt === aktuell.stimmt) {
         karteFertig = true;
-        geloest += 1;
-        elSterne.textContent = `⭐ ${geloest} / ${karten.length}`;
+        geloestInRunde += 1;
+        geloesteIds.add(aktuell.id);
+        speichereGeloesteIds();
+
+        elSterne.textContent = `⭐ ${geloestInRunde} / ${karten.length}`;
         elFeedback.className = "feedback richtig";
         renderSilbenText(elFeedback, "🌟 " + aktuell.aufloesung);
         elWeiter.textContent =
           index < karten.length - 1 ? "Nächste Karte ➡️" : "Ergebnis ansehen 🏆";
         elWeiter.classList.add("sichtbar");
+        aktualisiereVorratInfo();
       } else {
         elFeedback.className = "feedback nochmal";
         renderSilbenText(elFeedback, "Hmm, lies noch ein|mal ganz ge|nau!");
@@ -547,26 +436,77 @@
     }
 
     function zeigeEnde() {
+      stoppeVorlesen();
       elStufe.style.display = "none";
       elSatz.classList.remove("leicht-text");
       elBild.textContent = "🏆";
-      renderSilbenText(elSatz, "Su|per ge|macht, Quatsch-De|tek|ti|ve!");
+      renderSilbenText(elSatz, "Su|per ge|macht, Quatsch-De|tek|tiv!");
       elAntworten.style.display = "none";
       elFeedback.className = "feedback richtig";
-      renderSilbenText(elFeedback, `Ihr habt al|le ${karten.length} Kar|ten ge|löst.`);
-      elWeiter.textContent = "🔄 Nochmal spielen";
+      renderSilbenText(elFeedback, `Du hast al|le ${karten.length} Kar|ten die|ser Run|de ge|löst.`);
+      elWeiter.textContent = "🔄 Nächste Runde";
       elWeiter.classList.add("sichtbar");
+      aktualisiereVorratInfo();
     }
 
     function starteRunde() {
+      if (!AUFGABEN.length) return;
+
       const auswahl =
         aktiverFilter === "alle"
           ? AUFGABEN
           : AUFGABEN.filter((k) => k.stufe === aktiverFilter);
-      karten = mischen(auswahl);
+
+      let verfuegbar = auswahl.filter((k) => !geloesteIds.has(k.id));
+
+      // Wenn alle Karten dieser Stufe gelöst wurden, Stapel für diese Stufe wieder freigeben
+      if (verfuegbar.length === 0) {
+        auswahl.forEach((k) => geloesteIds.delete(k.id));
+        speichereGeloesteIds();
+        verfuegbar = auswahl;
+      }
+
+      karten = mischen(verfuegbar).slice(0, RUNDEN_GROESSE);
       index = 0;
-      geloest = 0;
+      geloestInRunde = 0;
       zeigeKarte();
+    }
+
+    async function ladeAufgaben() {
+      try {
+        const antwort = await fetch("./aufgaben.json", { cache: "no-cache" });
+        if (!antwort.ok) {
+          throw new Error(`HTTP ${antwort.status}`);
+        }
+        const daten = await antwort.json();
+        if (!Array.isArray(daten)) {
+          throw new Error("Ungültiges JSON-Format");
+        }
+
+        AUFGABEN = daten
+          .filter(istValideKarte)
+          .map((k, idx) => ({
+            ...k,
+            id: typeof k.id === "string" && k.id.trim() ? k.id : `karte_${idx}`,
+          }));
+
+        if (AUFGABEN.length === 0) {
+          throw new Error("Keine gültigen Karten gefunden");
+        }
+
+        aktualisiereFilterLabels();
+        starteRunde();
+      } catch (err) {
+        elStufe.style.display = "none";
+        elAntworten.style.display = "none";
+        elBild.textContent = "⚠️";
+        elSatz.textContent = "Die Karten konnten nicht geladen werden.";
+        elFeedback.className = "feedback nochmal";
+        elFeedback.textContent =
+          "Prüfe, ob aufgaben.json im selben Ordner liegt. Lokal bitte über einen Webserver (nicht per Doppelklick) öffnen.";
+        elVorratInfo.textContent = "Fehler beim Laden";
+        console.error("Fehler beim Laden von aufgaben.json:", err);
+      }
     }
 
     document.getElementById("btnStimmt").addEventListener("click", () => pruefe(true));
@@ -602,10 +542,16 @@
       });
     });
 
+    elResetBtn.addEventListener("click", () => {
+      geloesteIds.clear();
+      speichereGeloesteIds();
+      starteRunde();
+    });
+
     if ("speechSynthesis" in window) {
       elVorlesenBtn.addEventListener("click", () => {
         if (index >= karten.length) return;
-        window.speechSynthesis.cancel();
+        stoppeVorlesen();
         const klarText = karten[index].satz.replaceAll("|", "");
         const aussprache = new SpeechSynthesisUtterance(klarText);
         aussprache.lang = "de-DE";
@@ -616,7 +562,7 @@
       elVorlesenBtn.style.display = "none";
     }
 
-    starteRunde();
+    ladeAufgaben();
   </script>
 </body>
 </html>

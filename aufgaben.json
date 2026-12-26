@@ -1,0 +1,3242 @@
+[
+  {
+    "id": "l_001",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐱",
+    "satz": "Ei|ne Kat|ze.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Kat|ze."
+  },
+  {
+    "id": "l_002",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐶",
+    "satz": "Ein Hun|d.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Hun|d."
+  },
+  {
+    "id": "l_003",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚌",
+    "satz": "Ein Bus.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Bus."
+  },
+  {
+    "id": "l_004",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍌",
+    "satz": "Ei|ne Ba|na|ne.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Ba|na|ne."
+  },
+  {
+    "id": "l_005",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "☀️",
+    "satz": "Die Son|ne.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist die Son|ne."
+  },
+  {
+    "id": "l_006",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚗",
+    "satz": "Ein Au|to.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Au|to."
+  },
+  {
+    "id": "l_007",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐄",
+    "satz": "Ei|ne Kuh.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Kuh."
+  },
+  {
+    "id": "l_008",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⚽",
+    "satz": "Ein Ball.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Ball."
+  },
+  {
+    "id": "l_009",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦁",
+    "satz": "Der Lö|we.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist der Lö|we."
+  },
+  {
+    "id": "l_010",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐸",
+    "satz": "Ein Frosch.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Frosch."
+  },
+  {
+    "id": "l_011",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍎",
+    "satz": "Ein Ap|fel.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Ap|fel."
+  },
+  {
+    "id": "l_012",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐟",
+    "satz": "Ein Fisch.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Fisch."
+  },
+  {
+    "id": "l_013",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🏠",
+    "satz": "Ein Haus.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Haus."
+  },
+  {
+    "id": "l_014",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌙",
+    "satz": "Der Mon|d.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist der Mon|d."
+  },
+  {
+    "id": "l_015",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐷",
+    "satz": "Ein Schwein.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Schwein."
+  },
+  {
+    "id": "l_016",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐻",
+    "satz": "Ein Bär.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Bär."
+  },
+  {
+    "id": "l_017",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐳",
+    "satz": "Ein Wa|l.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Wa|l."
+  },
+  {
+    "id": "l_018",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🎩",
+    "satz": "Ein Hut.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Hut."
+  },
+  {
+    "id": "l_019",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍦",
+    "satz": "Ein Eis.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Eis."
+  },
+  {
+    "id": "l_020",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⛵",
+    "satz": "Ein Boot.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Boot."
+  },
+  {
+    "id": "l_021",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🛏️",
+    "satz": "Ein Bet|t.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Bet|t."
+  },
+  {
+    "id": "l_022",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚂",
+    "satz": "Ein Zug.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Zug."
+  },
+  {
+    "id": "l_023",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐭",
+    "satz": "Ei|ne Maus.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Maus."
+  },
+  {
+    "id": "l_024",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌳",
+    "satz": "Ein Baum.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Baum."
+  },
+  {
+    "id": "l_025",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌻",
+    "satz": "Ei|ne Blu|me.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Blu|me."
+  },
+  {
+    "id": "l_026",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⭐",
+    "satz": "Ein S|tern.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein S|tern."
+  },
+  {
+    "id": "l_027",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍕",
+    "satz": "Ei|ne Piz|za.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Piz|za."
+  },
+  {
+    "id": "l_028",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🎂",
+    "satz": "Ein Ku|chen.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Ku|chen."
+  },
+  {
+    "id": "l_029",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "📖",
+    "satz": "Ein Buch.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Buch."
+  },
+  {
+    "id": "l_030",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "👟",
+    "satz": "Ein Schuh.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Schuh."
+  },
+  {
+    "id": "l_031",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⏰",
+    "satz": "Ei|ne Uhr.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Uhr."
+  },
+  {
+    "id": "l_032",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐦",
+    "satz": "Ein Vo|gel.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Vo|gel."
+  },
+  {
+    "id": "l_033",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦆",
+    "satz": "Ei|ne En|te.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne En|te."
+  },
+  {
+    "id": "l_034",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐴",
+    "satz": "Ein Pferd.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Pferd."
+  },
+  {
+    "id": "l_035",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐑",
+    "satz": "Ein Schaf.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Schaf."
+  },
+  {
+    "id": "l_036",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐵",
+    "satz": "Ein Af|fe.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Af|fe."
+  },
+  {
+    "id": "l_037",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐰",
+    "satz": "Ein Ha|se.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Ha|se."
+  },
+  {
+    "id": "l_038",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐝",
+    "satz": "Ei|ne Bie|ne.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Bie|ne."
+  },
+  {
+    "id": "l_039",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦖",
+    "satz": "Ein Di|no.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ein Di|no."
+  },
+  {
+    "id": "l_040",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚀",
+    "satz": "Ei|ne Ra|ke|te.",
+    "stimmt": true,
+    "aufloesung": "Ja! Das ist ei|ne Ra|ke|te."
+  },
+  {
+    "id": "l_041",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐱",
+    "satz": "Der Lö|we.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Kat|ze."
+  },
+  {
+    "id": "l_042",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐱",
+    "satz": "Ein Bus.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Kat|ze."
+  },
+  {
+    "id": "l_043",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐱",
+    "satz": "Ein Eis.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Kat|ze."
+  },
+  {
+    "id": "l_044",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐶",
+    "satz": "Ein Wa|l.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Hun|d."
+  },
+  {
+    "id": "l_045",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐶",
+    "satz": "Ein Bär.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Hun|d."
+  },
+  {
+    "id": "l_046",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐶",
+    "satz": "Ein Frosch.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Hun|d."
+  },
+  {
+    "id": "l_047",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚌",
+    "satz": "Ein Ball.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bus."
+  },
+  {
+    "id": "l_048",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚌",
+    "satz": "Ein Af|fe.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bus."
+  },
+  {
+    "id": "l_049",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚌",
+    "satz": "Ei|ne Kuh.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bus."
+  },
+  {
+    "id": "l_050",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍌",
+    "satz": "Ein Di|no.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Ba|na|ne."
+  },
+  {
+    "id": "l_051",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍌",
+    "satz": "Ein Buch.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Ba|na|ne."
+  },
+  {
+    "id": "l_052",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍌",
+    "satz": "Ein Bus.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Ba|na|ne."
+  },
+  {
+    "id": "l_053",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "☀️",
+    "satz": "Ein Hun|d.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist die Son|ne."
+  },
+  {
+    "id": "l_054",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "☀️",
+    "satz": "Ei|ne Kuh.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist die Son|ne."
+  },
+  {
+    "id": "l_055",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "☀️",
+    "satz": "Ein Schwein.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist die Son|ne."
+  },
+  {
+    "id": "l_056",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚗",
+    "satz": "Ein Bär.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Au|to."
+  },
+  {
+    "id": "l_057",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚗",
+    "satz": "Ein Pferd.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Au|to."
+  },
+  {
+    "id": "l_058",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚗",
+    "satz": "Ei|ne Ra|ke|te.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Au|to."
+  },
+  {
+    "id": "l_059",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐄",
+    "satz": "Ein Hun|d.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Kuh."
+  },
+  {
+    "id": "l_060",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐄",
+    "satz": "Ein Ha|se.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Kuh."
+  },
+  {
+    "id": "l_061",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐄",
+    "satz": "Der Mon|d.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Kuh."
+  },
+  {
+    "id": "l_062",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⚽",
+    "satz": "Ein Af|fe.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ball."
+  },
+  {
+    "id": "l_063",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⚽",
+    "satz": "Ein Ku|chen.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ball."
+  },
+  {
+    "id": "l_064",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⚽",
+    "satz": "Ein Bär.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ball."
+  },
+  {
+    "id": "l_065",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦁",
+    "satz": "Ein Schuh.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist der Lö|we."
+  },
+  {
+    "id": "l_066",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦁",
+    "satz": "Ein Di|no.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist der Lö|we."
+  },
+  {
+    "id": "l_067",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦁",
+    "satz": "Ein Eis.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist der Lö|we."
+  },
+  {
+    "id": "l_068",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐸",
+    "satz": "Ei|ne Kat|ze.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Frosch."
+  },
+  {
+    "id": "l_069",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐸",
+    "satz": "Ein Fisch.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Frosch."
+  },
+  {
+    "id": "l_070",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐸",
+    "satz": "Ein Buch.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Frosch."
+  },
+  {
+    "id": "l_071",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍎",
+    "satz": "Ei|ne Maus.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ap|fel."
+  },
+  {
+    "id": "l_072",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍎",
+    "satz": "Ein Eis.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ap|fel."
+  },
+  {
+    "id": "l_073",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍎",
+    "satz": "Ein Frosch.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ap|fel."
+  },
+  {
+    "id": "l_074",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐟",
+    "satz": "Ein Schwein.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Fisch."
+  },
+  {
+    "id": "l_075",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐟",
+    "satz": "Ei|ne Maus.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Fisch."
+  },
+  {
+    "id": "l_076",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐟",
+    "satz": "Ei|ne Kuh.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Fisch."
+  },
+  {
+    "id": "l_077",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🏠",
+    "satz": "Ein Au|to.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Haus."
+  },
+  {
+    "id": "l_078",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🏠",
+    "satz": "Ein S|tern.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Haus."
+  },
+  {
+    "id": "l_079",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🏠",
+    "satz": "Ei|ne Kuh.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Haus."
+  },
+  {
+    "id": "l_080",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌙",
+    "satz": "Ein Baum.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist der Mon|d."
+  },
+  {
+    "id": "l_081",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌙",
+    "satz": "Ei|ne Ra|ke|te.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist der Mon|d."
+  },
+  {
+    "id": "l_082",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌙",
+    "satz": "Ein Hut.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist der Mon|d."
+  },
+  {
+    "id": "l_083",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐷",
+    "satz": "Ein Bus.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schwein."
+  },
+  {
+    "id": "l_084",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐷",
+    "satz": "Ei|ne Uhr.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schwein."
+  },
+  {
+    "id": "l_085",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐷",
+    "satz": "Ein Af|fe.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schwein."
+  },
+  {
+    "id": "l_086",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐻",
+    "satz": "Ein Ball.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bär."
+  },
+  {
+    "id": "l_087",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐻",
+    "satz": "Ein S|tern.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bär."
+  },
+  {
+    "id": "l_088",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐻",
+    "satz": "Ein Au|to.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bär."
+  },
+  {
+    "id": "l_089",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐳",
+    "satz": "Ein Ha|se.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Wa|l."
+  },
+  {
+    "id": "l_090",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐳",
+    "satz": "Ein Boot.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Wa|l."
+  },
+  {
+    "id": "l_091",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐳",
+    "satz": "Ei|ne Blu|me.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Wa|l."
+  },
+  {
+    "id": "l_092",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🎩",
+    "satz": "Ei|ne Bie|ne.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Hut."
+  },
+  {
+    "id": "l_093",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🎩",
+    "satz": "Ein Haus.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Hut."
+  },
+  {
+    "id": "l_094",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🎩",
+    "satz": "Die Son|ne.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Hut."
+  },
+  {
+    "id": "l_095",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍦",
+    "satz": "Ein Bus.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Eis."
+  },
+  {
+    "id": "l_096",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍦",
+    "satz": "Ein Schwein.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Eis."
+  },
+  {
+    "id": "l_097",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍦",
+    "satz": "Ein Boot.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Eis."
+  },
+  {
+    "id": "l_098",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⛵",
+    "satz": "Ein Au|to.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Boot."
+  },
+  {
+    "id": "l_099",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⛵",
+    "satz": "Ein Schwein.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Boot."
+  },
+  {
+    "id": "l_100",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⛵",
+    "satz": "Ei|ne Kuh.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Boot."
+  },
+  {
+    "id": "l_101",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🛏️",
+    "satz": "Ein S|tern.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bet|t."
+  },
+  {
+    "id": "l_102",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🛏️",
+    "satz": "Ein Hut.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bet|t."
+  },
+  {
+    "id": "l_103",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🛏️",
+    "satz": "Ei|ne Uhr.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Bet|t."
+  },
+  {
+    "id": "l_104",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚂",
+    "satz": "Ei|ne Blu|me.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Zug."
+  },
+  {
+    "id": "l_105",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚂",
+    "satz": "Ein Ap|fel.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Zug."
+  },
+  {
+    "id": "l_106",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚂",
+    "satz": "Ein Baum.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Zug."
+  },
+  {
+    "id": "l_107",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐭",
+    "satz": "Der Mon|d.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Maus."
+  },
+  {
+    "id": "l_108",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐭",
+    "satz": "Ein Hut.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Maus."
+  },
+  {
+    "id": "l_109",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐭",
+    "satz": "Die Son|ne.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Maus."
+  },
+  {
+    "id": "l_110",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌳",
+    "satz": "Ei|ne Ra|ke|te.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Baum."
+  },
+  {
+    "id": "l_111",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌳",
+    "satz": "Ein Ap|fel.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Baum."
+  },
+  {
+    "id": "l_112",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌳",
+    "satz": "Ein Af|fe.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Baum."
+  },
+  {
+    "id": "l_113",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌻",
+    "satz": "Ein Bär.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Blu|me."
+  },
+  {
+    "id": "l_114",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌻",
+    "satz": "Ein Ap|fel.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Blu|me."
+  },
+  {
+    "id": "l_115",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🌻",
+    "satz": "Ei|ne Uhr.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Blu|me."
+  },
+  {
+    "id": "l_116",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⭐",
+    "satz": "Ei|ne Blu|me.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein S|tern."
+  },
+  {
+    "id": "l_117",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⭐",
+    "satz": "Ein Hut.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein S|tern."
+  },
+  {
+    "id": "l_118",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⭐",
+    "satz": "Ein Ha|se.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein S|tern."
+  },
+  {
+    "id": "l_119",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍕",
+    "satz": "Ein Schwein.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Piz|za."
+  },
+  {
+    "id": "l_120",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍕",
+    "satz": "Ein Bet|t.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Piz|za."
+  },
+  {
+    "id": "l_121",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🍕",
+    "satz": "Ei|ne Ba|na|ne.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Piz|za."
+  },
+  {
+    "id": "l_122",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🎂",
+    "satz": "Ein Schwein.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ku|chen."
+  },
+  {
+    "id": "l_123",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🎂",
+    "satz": "Ein Bus.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ku|chen."
+  },
+  {
+    "id": "l_124",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🎂",
+    "satz": "Ein Bet|t.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ku|chen."
+  },
+  {
+    "id": "l_125",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "📖",
+    "satz": "Ein S|tern.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Buch."
+  },
+  {
+    "id": "l_126",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "📖",
+    "satz": "Ein Hut.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Buch."
+  },
+  {
+    "id": "l_127",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "📖",
+    "satz": "Die Son|ne.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Buch."
+  },
+  {
+    "id": "l_128",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "👟",
+    "satz": "Der Mon|d.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schuh."
+  },
+  {
+    "id": "l_129",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "👟",
+    "satz": "Ei|ne Bie|ne.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schuh."
+  },
+  {
+    "id": "l_130",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "👟",
+    "satz": "Ein Bet|t.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schuh."
+  },
+  {
+    "id": "l_131",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⏰",
+    "satz": "Der Mon|d.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Uhr."
+  },
+  {
+    "id": "l_132",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⏰",
+    "satz": "Ei|ne En|te.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Uhr."
+  },
+  {
+    "id": "l_133",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "⏰",
+    "satz": "Ein S|tern.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Uhr."
+  },
+  {
+    "id": "l_134",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐦",
+    "satz": "Ein Schuh.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Vo|gel."
+  },
+  {
+    "id": "l_135",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐦",
+    "satz": "Ein Frosch.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Vo|gel."
+  },
+  {
+    "id": "l_136",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐦",
+    "satz": "Ein Wa|l.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Vo|gel."
+  },
+  {
+    "id": "l_137",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦆",
+    "satz": "Der Lö|we.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne En|te."
+  },
+  {
+    "id": "l_138",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦆",
+    "satz": "Ein Bär.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne En|te."
+  },
+  {
+    "id": "l_139",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦆",
+    "satz": "Ein Ha|se.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne En|te."
+  },
+  {
+    "id": "l_140",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐴",
+    "satz": "Ein Af|fe.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Pferd."
+  },
+  {
+    "id": "l_141",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐴",
+    "satz": "Ein Wa|l.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Pferd."
+  },
+  {
+    "id": "l_142",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐴",
+    "satz": "Ein Di|no.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Pferd."
+  },
+  {
+    "id": "l_143",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐑",
+    "satz": "Ein Ku|chen.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schaf."
+  },
+  {
+    "id": "l_144",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐑",
+    "satz": "Ein Di|no.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schaf."
+  },
+  {
+    "id": "l_145",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐑",
+    "satz": "Ein S|tern.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Schaf."
+  },
+  {
+    "id": "l_146",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐵",
+    "satz": "Ein Baum.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Af|fe."
+  },
+  {
+    "id": "l_147",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐵",
+    "satz": "Ein Schwein.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Af|fe."
+  },
+  {
+    "id": "l_148",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐵",
+    "satz": "Der Lö|we.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Af|fe."
+  },
+  {
+    "id": "l_149",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐰",
+    "satz": "Ei|ne En|te.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ha|se."
+  },
+  {
+    "id": "l_150",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐰",
+    "satz": "Ein Vo|gel.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ha|se."
+  },
+  {
+    "id": "l_151",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐰",
+    "satz": "Ein Au|to.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Ha|se."
+  },
+  {
+    "id": "l_152",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐝",
+    "satz": "Ei|ne Ba|na|ne.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Bie|ne."
+  },
+  {
+    "id": "l_153",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐝",
+    "satz": "Ein Ball.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Bie|ne."
+  },
+  {
+    "id": "l_154",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🐝",
+    "satz": "Ein Frosch.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Bie|ne."
+  },
+  {
+    "id": "l_155",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦖",
+    "satz": "Ein Ap|fel.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Di|no."
+  },
+  {
+    "id": "l_156",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦖",
+    "satz": "Ein Ku|chen.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Di|no."
+  },
+  {
+    "id": "l_157",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🦖",
+    "satz": "Ei|ne Ra|ke|te.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ein Di|no."
+  },
+  {
+    "id": "l_158",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚀",
+    "satz": "Die Son|ne.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Ra|ke|te."
+  },
+  {
+    "id": "l_159",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚀",
+    "satz": "Ei|ne Blu|me.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Ra|ke|te."
+  },
+  {
+    "id": "l_160",
+    "stufe": "leicht",
+    "thema": "Basis",
+    "bild": "🚀",
+    "satz": "Ein Di|no.",
+    "stimmt": false,
+    "aufloesung": "Quatsch! Das ist ei|ne Ra|ke|te."
+  },
+  {
+    "id": "p_001",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐮",
+    "satz": "Die Kuh friss|t ger|ne fri|sches Gras.",
+    "stimmt": true,
+    "aufloesung": "Kü|he fres|sen am liebs|ten saf|ti|ge|s Gras."
+  },
+  {
+    "id": "p_002",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐷",
+    "satz": "Das Schwein f|lieg|t hoch zum Him|mel.",
+    "stimmt": false,
+    "aufloesung": "Schwei|ne kön|nen ga|r nicht f|lie|gen."
+  },
+  {
+    "id": "p_003",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐔",
+    "satz": "Das Huhn leg|t je|den Tag Ei|er.",
+    "stimmt": true,
+    "aufloesung": "Hüh|ner le|gen tat|säch|lich vie|le Ei|er."
+  },
+  {
+    "id": "p_004",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐑",
+    "satz": "Das Schaf putz|t sich die Zäh|ne.",
+    "stimmt": false,
+    "aufloesung": "Scha|fe be|nut|zen nie|mals ei|ne Zahn|bürs|te."
+  },
+  {
+    "id": "p_005",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐴",
+    "satz": "Das Pferd ga|lop|pier|t über die Wie|se.",
+    "stimmt": true,
+    "aufloesung": "P|fer|de lau|fen sehr schnell un|d ga|lop|pie|ren."
+  },
+  {
+    "id": "p_006",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🦆",
+    "satz": "Die En|te kocht ei|ne war|me Sup|pe.",
+    "stimmt": false,
+    "aufloesung": "En|ten kön|nen über|haup|t nicht ko|chen."
+  },
+  {
+    "id": "p_007",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐱",
+    "satz": "Die Kat|ze fäng|t ei|ne klei|ne Maus.",
+    "stimmt": true,
+    "aufloesung": "Kat|zen ja|gen ger|ne Mäu|se."
+  },
+  {
+    "id": "p_008",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐶",
+    "satz": "Der Hun|d liest ein di|ckes Buch.",
+    "stimmt": false,
+    "aufloesung": "Hun|de kön|nen k|ei|ne Bü|cher le|sen."
+  },
+  {
+    "id": "p_009",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐐",
+    "satz": "Die Zie|ge klet|ter|t auf gro|ße Stei|ne.",
+    "stimmt": true,
+    "aufloesung": "Zie|gen klet|tern wirk|lich sehr ge|schick|t."
+  },
+  {
+    "id": "p_010",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🫏",
+    "satz": "Der E|sel fähr|t mit dem Fahr|ra|d.",
+    "stimmt": false,
+    "aufloesung": "E|sel fah|ren na|tür|lich k|ein Fahr|ra|d."
+  },
+  {
+    "id": "p_011",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🪿",
+    "satz": "Die Gans schwimm|t auf dem Teich.",
+    "stimmt": true,
+    "aufloesung": "Gän|se schwim|men sehr ger|ne im Was|ser."
+  },
+  {
+    "id": "p_012",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐓",
+    "satz": "Der Hahn schläft in ei|nem Bet|t.",
+    "stimmt": false,
+    "aufloesung": "Häh|ne schla|fen nachts auf ei|ner Stan|ge."
+  },
+  {
+    "id": "p_013",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐤",
+    "satz": "Das klei|ne Kü|ken piep|t ganz lei|se.",
+    "stimmt": true,
+    "aufloesung": "Klei|ne Kü|ken ma|chen lei|se Piep|tö|ne."
+  },
+  {
+    "id": "p_014",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐖",
+    "satz": "Das Fer|kel träg|t ei|ne blau|e Ho|se.",
+    "stimmt": false,
+    "aufloesung": "Tie|re tra|gen k|ei|ne Ho|sen."
+  },
+  {
+    "id": "p_015",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐰",
+    "satz": "Das Ka|nin|chen knab|ber|t an ei|ner Ka|rot|te.",
+    "stimmt": true,
+    "aufloesung": "Ka|nin|chen es|sen sehr ger|ne Ka|rot|ten."
+  },
+  {
+    "id": "p_016",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐂",
+    "satz": "Der S|tier tanz|t im bun|ten Klei|d.",
+    "stimmt": false,
+    "aufloesung": "S|tie|re tan|zen nie|mals in bun|ten Klei|dern."
+  },
+  {
+    "id": "p_017",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐭",
+    "satz": "Die klei|ne Maus sucht nach Fut|ter.",
+    "stimmt": true,
+    "aufloesung": "Mäu|se su|chen stän|dig nach Fut|ter."
+  },
+  {
+    "id": "p_018",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐦",
+    "satz": "Die Tau|be taucht tie|f im See.",
+    "stimmt": false,
+    "aufloesung": "Tau|ben kön|nen ga|r nicht tau|chen."
+  },
+  {
+    "id": "p_019",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐑",
+    "satz": "Das Schaf hat wei|che wei|ße Wol|le.",
+    "stimmt": true,
+    "aufloesung": "Scha|fe ha|ben ein di|ckes Fell aus Wol|le."
+  },
+  {
+    "id": "p_020",
+    "stufe": "profi",
+    "thema": "Tiere auf dem Bauernhof",
+    "bild": "🐮",
+    "satz": "Die Kuh klet|ter|t auf den Baum.",
+    "stimmt": false,
+    "aufloesung": "Kü|he kön|nen über|haup|t nicht klet|tern."
+  },
+  {
+    "id": "p_021",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦁",
+    "satz": "Der Lö|we schläft gern in der Son|ne.",
+    "stimmt": true,
+    "aufloesung": "Lö|wen ru|hen sich oft in der Son|ne aus."
+  },
+  {
+    "id": "p_022",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐒",
+    "satz": "Der Af|fe putz|t die Zäh|ne mit Ketch|up.",
+    "stimmt": false,
+    "aufloesung": "Af|fen es|sen lie|ber sü|ße Früch|te."
+  },
+  {
+    "id": "p_023",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐘",
+    "satz": "Der E|le|fant hat ei|nen sehr lan|gen Rüs|sel.",
+    "stimmt": true,
+    "aufloesung": "Mit dem Rüs|sel kann der E|le|fant trin|ken."
+  },
+  {
+    "id": "p_024",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦒",
+    "satz": "Die Gi|raf|fe f|lieg|t mit F|lü|geln zum Mon|d.",
+    "stimmt": false,
+    "aufloesung": "Gi|raf|fen ha|ben k|ei|ne F|lü|gel un|d lau|fen am Bo|den."
+  },
+  {
+    "id": "p_025",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐊",
+    "satz": "Das Kro|ko|dil schwimm|t lei|se im war|men Was|ser.",
+    "stimmt": true,
+    "aufloesung": "Kro|ko|di|le kön|nen sehr gut schwim|men un|d tau|chen."
+  },
+  {
+    "id": "p_026",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐍",
+    "satz": "Die Schlan|ge träg|t sechs bun|te So|cken.",
+    "stimmt": false,
+    "aufloesung": "Schlan|gen ha|ben ga|r k|ei|ne Fü|ße für So|cken."
+  },
+  {
+    "id": "p_027",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦜",
+    "satz": "Der bun|te Pa|pa|gei sitz|t im ho|hen Baum.",
+    "stimmt": true,
+    "aufloesung": "Pa|pa|gei|en lie|ben ho|he Äs|te im D|schun|gel."
+  },
+  {
+    "id": "p_028",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐅",
+    "satz": "Der Ti|ger back|t ei|ne Tor|te aus Scho|ko|la|de.",
+    "stimmt": false,
+    "aufloesung": "Ti|ger kön|nen nicht ba|cken un|d ja|gen Fleisch."
+  },
+  {
+    "id": "p_029",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐸",
+    "satz": "Der grü|ne Frosch hüpft auf ein Blat|t.",
+    "stimmt": true,
+    "aufloesung": "Frösche kön|nen sehr weit un|d hoch hüp|fen."
+  },
+  {
+    "id": "p_030",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦓",
+    "satz": "Das Ze|bra fähr|t mit dem ro|ten Rol|ler.",
+    "stimmt": false,
+    "aufloesung": "Ze|bras lau|fen schnell auf ih|ren vier Hu|fen."
+  },
+  {
+    "id": "p_031",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦥",
+    "satz": "Das Faul|tier klet|ter|t nur sehr lang|sam.",
+    "stimmt": true,
+    "aufloesung": "Faul|tie|re be|we|gen sich im|mer im Schneck|en|tem|po."
+  },
+  {
+    "id": "p_032",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦛",
+    "satz": "Das Nil|pferd tanz|t Bal|let|t im ro|sa Klei|d.",
+    "stimmt": false,
+    "aufloesung": "Nil|pfer|de schwim|men lie|ber im küh|len Fluss."
+  },
+  {
+    "id": "p_033",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦍",
+    "satz": "Der gro|ße Go|ril|la friss|t gern grü|ne Blät|ter.",
+    "stimmt": true,
+    "aufloesung": "Go|ril|las er|näh|ren sich von Pflan|zen un|d Blät|tern."
+  },
+  {
+    "id": "p_034",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐆",
+    "satz": "Der Le|o|pard mal|t bun|te Punk|te auf Stei|ne.",
+    "stimmt": false,
+    "aufloesung": "Le|o|par|den ha|ben ih|re Fle|cken auf dem Fell."
+  },
+  {
+    "id": "p_035",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦩",
+    "satz": "Der Fla|min|go steht auf nur ei|nem Bein.",
+    "stimmt": true,
+    "aufloesung": "Fla|min|gos ru|hen sich oft auf ei|nem Bein aus."
+  },
+  {
+    "id": "p_036",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦇",
+    "satz": "Die Fle|der|maus liest nachts ei|ne di|cke Zei|tung.",
+    "stimmt": false,
+    "aufloesung": "Fle|der|mäu|se kön|nen ga|r nicht le|sen."
+  },
+  {
+    "id": "p_037",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦎",
+    "satz": "Das Cha|mä|le|o|n än|der|t sei|ne bun|te Fa|r|be.",
+    "stimmt": true,
+    "aufloesung": "Cha|mä|le|ons kön|nen ih|re Fa|r|be zur Tar|nung wech|seln."
+  },
+  {
+    "id": "p_038",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🦏",
+    "satz": "Das Nas|horn sing|t im Chor ein Lie|d.",
+    "stimmt": false,
+    "aufloesung": "Nas|hör|ner sin|gen k|ei|ne Lie|der für un|s."
+  },
+  {
+    "id": "p_039",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐜",
+    "satz": "Die Amei|se träg|t ein schwe|res Blat|t heim.",
+    "stimmt": true,
+    "aufloesung": "Amei|sen sin|d un|glaub|lich stark für ih|re Grö|ße."
+  },
+  {
+    "id": "p_040",
+    "stufe": "profi",
+    "thema": "Wilde Tiere und Dschungel",
+    "bild": "🐢",
+    "satz": "Die Schild|krö|te f|lieg|t mit ei|nem Hub|schrau|ber weg.",
+    "stimmt": false,
+    "aufloesung": "Schild|krö|ten krie|chen lang|sam über die Er|de."
+  },
+  {
+    "id": "p_041",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚗",
+    "satz": "Ein ro|tes Au|to fähr|t auf der Stra|ße.",
+    "stimmt": true,
+    "aufloesung": "Au|tos fah|ren auf Stra|ßen."
+  },
+  {
+    "id": "p_042",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚂",
+    "satz": "Die al|te Dampf|lo|k fähr|t auf har|ten Schie|nen.",
+    "stimmt": true,
+    "aufloesung": "Zü|ge fah|ren si|cher auf Schie|nen."
+  },
+  {
+    "id": "p_043",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚲",
+    "satz": "Das Fahr|ra|d hat zwei run|de Rä|der.",
+    "stimmt": true,
+    "aufloesung": "Ein Fahr|ra|d hat im|mer zwei Rä|der."
+  },
+  {
+    "id": "p_044",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚒",
+    "satz": "Die Feu|er|wehr löscht bren|nen|des Feu|er mit Was|ser.",
+    "stimmt": true,
+    "aufloesung": "Die Feu|er|wehr be|nutz|t Was|ser zum Lö|schen."
+  },
+  {
+    "id": "p_045",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚜",
+    "satz": "Der gro|ße Trak|tor hilft auf dem Feld.",
+    "stimmt": true,
+    "aufloesung": "Trak|to|ren fah|ren oft auf Fel|dern."
+  },
+  {
+    "id": "p_046",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "✈️",
+    "satz": "Das Flug|zeug f|lieg|t hoch über den Wol|ken.",
+    "stimmt": true,
+    "aufloesung": "Flug|zeu|ge f|lie|gen hoch am Him|mel."
+  },
+  {
+    "id": "p_047",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚢",
+    "satz": "Das gro|ße Schiff schwimm|t auf dem Meer.",
+    "stimmt": true,
+    "aufloesung": "Schif|fe schwim|men si|cher auf dem Was|ser."
+  },
+  {
+    "id": "p_048",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚌",
+    "satz": "Der gel|be Bus bring|t vie|le Kin|der mit.",
+    "stimmt": true,
+    "aufloesung": "Der Bus fähr|t Kin|der zur Schu|le."
+  },
+  {
+    "id": "p_049",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚑",
+    "satz": "Der wei|ße Kran|ken|wa|gen hat ein blau|es Licht.",
+    "stimmt": true,
+    "aufloesung": "Kran|ken|wa|gen ha|ben ein lau|tes Blau|licht."
+  },
+  {
+    "id": "p_050",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚁",
+    "satz": "Ein Hub|schrau|ber kann ge|ra|de in die Luft stei|gen.",
+    "stimmt": true,
+    "aufloesung": "Hub|schrau|ber stei|gen di|rek|t nach o|ben."
+  },
+  {
+    "id": "p_051",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🏎️",
+    "satz": "Das ro|te Renn|au|to trink|t war|men Ka|kao.",
+    "stimmt": false,
+    "aufloesung": "Renn|au|to|s trin|ken k|ei|nen Ka|kao, son|dern brau|chen Ben|zin."
+  },
+  {
+    "id": "p_052",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚆",
+    "satz": "Der schnel|le Zug klet|ter|t auf ho|he Bäu|me.",
+    "stimmt": false,
+    "aufloesung": "Zü|ge kön|nen nur auf Schie|nen fah|ren."
+  },
+  {
+    "id": "p_053",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🛹",
+    "satz": "Das bun|te S|kate|board sing|t ein lau|tes Lie|d.",
+    "stimmt": false,
+    "aufloesung": "S|kate|boards ha|ben k|ei|nen Mun|d zum Sin|gen."
+  },
+  {
+    "id": "p_054",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚛",
+    "satz": "Der gro|ße Last|wa|gen schläft nachts im Bet|t.",
+    "stimmt": false,
+    "aufloesung": "Last|wa|gen ste|hen auf gro|ßen Park|plät|zen."
+  },
+  {
+    "id": "p_055",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚀",
+    "satz": "Die Ra|ke|te f|lieg|t zum Ein|kau|fen in den Su|per|mark|t.",
+    "stimmt": false,
+    "aufloesung": "Ra|ke|ten f|lie|gen in|s Welt|all, nicht zum Su|per|mark|t."
+  },
+  {
+    "id": "p_056",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "⛵",
+    "satz": "Das klei|ne Se|gel|boot fähr|t über die grü|ne Wie|se.",
+    "stimmt": false,
+    "aufloesung": "Boo|te schwim|men nur auf dem Was|ser."
+  },
+  {
+    "id": "p_057",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🛵",
+    "satz": "Der Mo|tor|rol|ler träg|t ei|ne di|cke Müt|ze aus Wol|le.",
+    "stimmt": false,
+    "aufloesung": "Fahr|zeu|ge frie|ren nicht un|d brau|chen k|ei|ne Müt|zen."
+  },
+  {
+    "id": "p_058",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🛴",
+    "satz": "Mein bun|ter Tret|rol|ler back|t ei|ne sü|ße Piz|za.",
+    "stimmt": false,
+    "aufloesung": "Tret|rol|ler kön|nen na|tür|lich nicht ko|chen o|der ba|cken."
+  },
+  {
+    "id": "p_059",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚓",
+    "satz": "Das Po|li|zei|au|to träg|t bun|te Schu|he an den Rä|dern.",
+    "stimmt": false,
+    "aufloesung": "Po|li|zei|au|to|s ha|ben Rei|fen un|d tra|gen k|ei|ne Schu|he."
+  },
+  {
+    "id": "p_060",
+    "stufe": "profi",
+    "thema": "Autos, Züge und Fahrzeuge",
+    "bild": "🚕",
+    "satz": "Das gel|be Ta|xi friss|t gern fri|sches Gras.",
+    "stimmt": false,
+    "aufloesung": "Ta|xis sin|d Ma|schi|nen un|d fres|sen k|ein Gras."
+  },
+  {
+    "id": "p_061",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍎",
+    "satz": "Der ro|te Ap|fel schmeck|t sehr süß.",
+    "stimmt": true,
+    "aufloesung": "Äp|fel sin|d ge|sun|d un|d schme|cken le|cke|r süß."
+  },
+  {
+    "id": "p_062",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍌",
+    "satz": "Die Ba|na|ne träg|t ei|ne blau|e Müt|ze.",
+    "stimmt": false,
+    "aufloesung": "Ba|na|nen tra|gen na|tür|lich nie|mals ei|ne Müt|ze."
+  },
+  {
+    "id": "p_063",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🥛",
+    "satz": "Fri|sche Milch ist weiß un|d kal|t.",
+    "stimmt": true,
+    "aufloesung": "Milch aus dem Kühl|schrank ist weiß un|d kal|t."
+  },
+  {
+    "id": "p_064",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍞",
+    "satz": "Das Brot schwimm|t im tie|fen See.",
+    "stimmt": false,
+    "aufloesung": "Brot kann ga|r nicht im Was|ser schwim|men."
+  },
+  {
+    "id": "p_065",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🥕",
+    "satz": "Ei|ne Ka|rot|te wächst in der Er|de.",
+    "stimmt": true,
+    "aufloesung": "Ka|rot|ten wach|sen wirk|lich tie|f im Gar|ten|bo|den."
+  },
+  {
+    "id": "p_066",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍦",
+    "satz": "Das kal|te Eis bell|t wie ein Hun|d.",
+    "stimmt": false,
+    "aufloesung": "Nur Hun|de bel|len, Eis kann das nicht."
+  },
+  {
+    "id": "p_067",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍕",
+    "satz": "Auf der Piz|za schmilz|t gel|ber Kä|se.",
+    "stimmt": true,
+    "aufloesung": "Kä|se schmilz|t beim Ba|cken auf der Piz|za."
+  },
+  {
+    "id": "p_068",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍝",
+    "satz": "Die lan|gen Nu|deln käm|men ih|re Haa|re.",
+    "stimmt": false,
+    "aufloesung": "Nu|deln ha|ben ga|r k|ei|ne Haa|re zum Käm|men."
+  },
+  {
+    "id": "p_069",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍓",
+    "satz": "Erd|bee|ren sin|d rot un|d sehr saf|tig.",
+    "stimmt": true,
+    "aufloesung": "Rei|fe Erd|bee|ren sin|d rot un|d schme|cken saf|tig."
+  },
+  {
+    "id": "p_070",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🧀",
+    "satz": "Der gel|be Kä|se sing|t ein Lie|d.",
+    "stimmt": false,
+    "aufloesung": "Kä|se kann na|tür|lich k|ei|ne Lie|der sin|gen."
+  },
+  {
+    "id": "p_071",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🥣",
+    "satz": "War|me Sup|pe es|sen wir mit dem Löf|fel.",
+    "stimmt": true,
+    "aufloesung": "Sup|pe löf|fel|t man am bes|ten ganz vor|sich|tig."
+  },
+  {
+    "id": "p_072",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🥚",
+    "satz": "Das klei|ne Ei f|lieg|t zum Mon|d.",
+    "stimmt": false,
+    "aufloesung": "Ei|er ha|ben k|ei|ne F|lü|gel un|d f|lie|gen nicht."
+  },
+  {
+    "id": "p_073",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍋",
+    "satz": "Die gel|be Zi|tro|ne ist sehr sau|e|r.",
+    "stimmt": true,
+    "aufloesung": "Zi|tro|nen sin|d gelb un|d schme|cken ganz sau|e|r."
+  },
+  {
+    "id": "p_074",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍫",
+    "satz": "Scho|ko|la|de wächst an Tan|nen im Wald.",
+    "stimmt": false,
+    "aufloesung": "Scho|ko|la|de wächst nicht an Na|del|bäu|men im Wald."
+  },
+  {
+    "id": "p_075",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "💧",
+    "satz": "Kla|res Was|ser löscht den gro|ßen Durst.",
+    "stimmt": true,
+    "aufloesung": "Was|ser ist das bes|te Mit|tel ge|gen Durst."
+  },
+  {
+    "id": "p_076",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🥒",
+    "satz": "Die Gur|ke fähr|t mit dem Rol|ler.",
+    "stimmt": false,
+    "aufloesung": "Gur|ken kön|nen k|ei|nen Rol|ler fah|ren."
+  },
+  {
+    "id": "p_077",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🥞",
+    "satz": "Pfann|ku|chen bra|ten wir in der Pfan|ne.",
+    "stimmt": true,
+    "aufloesung": "In der hei|ßen Pfan|ne back|t man Pfann|ku|chen."
+  },
+  {
+    "id": "p_078",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍿",
+    "satz": "Pop|corn tanz|t ger|ne im bun|ten Zir|kus.",
+    "stimmt": false,
+    "aufloesung": "Pop|corn kann nicht im Zir|kus tan|zen."
+  },
+  {
+    "id": "p_079",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🍇",
+    "satz": "Vie|le Wein|trau|ben hän|gen an ei|ner Re|be.",
+    "stimmt": true,
+    "aufloesung": "Wein|trau|ben wach|sen zu|sam|men an Re|ben im Gar|ten."
+  },
+  {
+    "id": "p_080",
+    "stufe": "profi",
+    "thema": "Essen und Trinken",
+    "bild": "🥨",
+    "satz": "Die brau|ne Bre|zel schläft im Bet|t.",
+    "stimmt": false,
+    "aufloesung": "Bre|zeln schla|fen nicht im ge|müt|li|chen Bet|t."
+  },
+  {
+    "id": "p_081",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🏴‍☠️",
+    "satz": "Pi|ra|ten fah|ren mit ei|nem Schiff.",
+    "stimmt": true,
+    "aufloesung": "Pi|ra|ten fah|ren mit Schif|fen über das Meer."
+  },
+  {
+    "id": "p_082",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🦜",
+    "satz": "Der Pa|pa|gei kocht ei|ne hei|ße Sup|pe.",
+    "stimmt": false,
+    "aufloesung": "Vö|gel kön|nen ga|r nicht am Herd ko|chen."
+  },
+  {
+    "id": "p_083",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🗺️",
+    "satz": "Die Schatz|kar|te zeig|t den ge|hei|men Weg.",
+    "stimmt": true,
+    "aufloesung": "Schatz|kar|ten zei|gen den Weg zum Ver|steck."
+  },
+  {
+    "id": "p_084",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🦈",
+    "satz": "Der Hai putz|t sei|ne Zäh|ne gründ|lich.",
+    "stimmt": false,
+    "aufloesung": "Hai|e be|nut|zen na|tür|lich k|ei|ne Zahn|bürs|te."
+  },
+  {
+    "id": "p_085",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🏝️",
+    "satz": "Auf der In|sel wach|sen ho|he Pal|men.",
+    "stimmt": true,
+    "aufloesung": "Auf ein|sa|men In|seln ste|hen oft Pal|men."
+  },
+  {
+    "id": "p_086",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "⛵",
+    "satz": "Das Se|gel|schiff f|lieg|t über die Wol|ken.",
+    "stimmt": false,
+    "aufloesung": "Schif|fe schwim|men im Was|ser un|d f|lie|gen nicht."
+  },
+  {
+    "id": "p_087",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "⚓",
+    "satz": "Der schwe|re An|ker sink|t in|s Meer.",
+    "stimmt": true,
+    "aufloesung": "Ein schwe|rer An|ker stopp|t das Schiff."
+  },
+  {
+    "id": "p_088",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🐵",
+    "satz": "Der klei|ne Af|fe steu|er|t das Schiff.",
+    "stimmt": false,
+    "aufloesung": "Af|fen kön|nen k|ein gro|ßes Schiff len|ken."
+  },
+  {
+    "id": "p_089",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "💎",
+    "satz": "In der Kis|te glän|zen vie|le Ta|le|r.",
+    "stimmt": true,
+    "aufloesung": "Pi|ra|ten lie|ben fun|keln|des Gold un|d Schät|ze."
+  },
+  {
+    "id": "p_090",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🐙",
+    "satz": "Die Kra|ke liest ein di|ckes Buch.",
+    "stimmt": false,
+    "aufloesung": "Tie|re im Meer kön|nen k|ei|ne Bü|cher le|sen."
+  },
+  {
+    "id": "p_091",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🔭",
+    "satz": "Der Ka|pi|tän schaut durch das Fern|rohr.",
+    "stimmt": true,
+    "aufloesung": "Mit dem Fern|rohr kann man weit bli|cken."
+  },
+  {
+    "id": "p_092",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🏝️",
+    "satz": "Auf der In|sel wach|sen sü|ße Bon|bons.",
+    "stimmt": false,
+    "aufloesung": "Bon|bons wach|sen lei|der nicht auf Bäu|men."
+  },
+  {
+    "id": "p_093",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🦈",
+    "satz": "Der wil|de Hai schwimm|t im Was|ser.",
+    "stimmt": true,
+    "aufloesung": "Hai|e le|ben un|d schwim|men im tie|fen Meer."
+  },
+  {
+    "id": "p_094",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "⚓",
+    "satz": "Der An|ker ist leicht wie Wat|te.",
+    "stimmt": false,
+    "aufloesung": "Ein ech|ter An|ker ist aus schwe|rem Ei|sen."
+  },
+  {
+    "id": "p_095",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "⛵",
+    "satz": "Der Win|d weht in das Se|gel.",
+    "stimmt": true,
+    "aufloesung": "Der Win|d treib|t das Se|gel|schiff schnell an."
+  },
+  {
+    "id": "p_096",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🏴‍☠️",
+    "satz": "Ein Pi|rat schläft in ei|ner Ba|de|wan|ne.",
+    "stimmt": false,
+    "aufloesung": "Pi|ra|ten schla|fen an Bord in Hän|ge|mat|ten."
+  },
+  {
+    "id": "p_097",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "⚔️",
+    "satz": "Der See|räu|ber träg|t ein kur|z|es Schwer|t.",
+    "stimmt": true,
+    "aufloesung": "Vie|le Pi|ra|ten tra|gen ein Schwer|t am Gür|tel."
+  },
+  {
+    "id": "p_098",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "💎",
+    "satz": "In der Schatz|tru|he lie|gen war|me Würs|te.",
+    "stimmt": false,
+    "aufloesung": "In ei|ner Schatz|tru|he ver|steck|t man e|her Gold."
+  },
+  {
+    "id": "p_099",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🦜",
+    "satz": "Der bun|te Pa|pa|gei ruft ganz laut.",
+    "stimmt": true,
+    "aufloesung": "Pa|pa|gei|en kön|nen oft sehr laut ru|fen."
+  },
+  {
+    "id": "p_100",
+    "stufe": "profi",
+    "thema": "Piraten und Abenteuer",
+    "bild": "🗺️",
+    "satz": "Die Schatz|kar|te be|steht ganz aus Scho|ko|la|de.",
+    "stimmt": false,
+    "aufloesung": "Al|te Schatz|kar|ten sin|d aus fes|tem Pa|pier."
+  },
+  {
+    "id": "p_101",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🚀",
+    "satz": "Ei|ne Ra|ke|te f|lieg|t hoch in das Welt|all.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, Ra|ke|ten f|lie|gen weit hin|auf zu den S|ter|nen."
+  },
+  {
+    "id": "p_102",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🌕",
+    "satz": "Der Mon|d ist aus gel|bem Kä|se ge|macht.",
+    "stimmt": false,
+    "aufloesung": "Der Mon|d be|steht aus fes|tem Stein un|d Staub."
+  },
+  {
+    "id": "p_103",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "☀️",
+    "satz": "Die Son|ne ist sehr heiß un|d hell.",
+    "stimmt": true,
+    "aufloesung": "Ja, die Son|ne wärm|t un|se|re gan|ze Er|de."
+  },
+  {
+    "id": "p_104",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🚀",
+    "satz": "Ei|ne Ra|ke|te wird mit sü|ße|r Li|mo|na|de ge|tank|t.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, Ra|ke|ten f|lie|gen mit ech|tem Treib|stoff in|s All."
+  },
+  {
+    "id": "p_105",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "⭐",
+    "satz": "In der Nacht fun|keln vie|le S|ter|ne am Him|mel.",
+    "stimmt": true,
+    "aufloesung": "Ge|nau, S|ter|ne leuch|ten nachts am dunk|len Him|mel."
+  },
+  {
+    "id": "p_106",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🌍",
+    "satz": "Die Er|de hat vier gro|ße bun|te Rä|der.",
+    "stimmt": false,
+    "aufloesung": "Die Er|de ist rund un|d hat k|ei|ne Rä|der."
+  },
+  {
+    "id": "p_107",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🧑‍🚀",
+    "satz": "As|tro|nau|ten tra|gen im Welt|all ei|nen di|cken An|zug.",
+    "stimmt": true,
+    "aufloesung": "Der Schutz|an|zug gib|t ih|nen Luft zum At|men."
+  },
+  {
+    "id": "p_108",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🧑‍🚀",
+    "satz": "As|tro|nau|ten schla|fen nachts kop|f|über auf Bäu|men.",
+    "stimmt": false,
+    "aufloesung": "Im Welt|all schla|fen sie in fes|ten Schlaf|sä|cken."
+  },
+  {
+    "id": "p_109",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🌍",
+    "satz": "Die Er|de dreht sich um die Son|ne.",
+    "stimmt": true,
+    "aufloesung": "Stimm|t, die Er|de kreist um die Son|ne."
+  },
+  {
+    "id": "p_110",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "⭐",
+    "satz": "Klei|ne S|ter|ne fal|len mor|gens in mei|ne Sup|pe.",
+    "stimmt": false,
+    "aufloesung": "S|ter|ne blei|ben im|mer weit o|ben am Him|mel."
+  },
+  {
+    "id": "p_111",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🪐",
+    "satz": "Der Pla|net Sa|turn hat wun|der|schö|ne Rin|ge.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, sei|ne Rin|ge be|ste|hen aus Eis un|d Stein."
+  },
+  {
+    "id": "p_112",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "☀️",
+    "satz": "Die Son|ne geht im Kühl|schrank schla|fen.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, die Son|ne scheint im|mer im Welt|all."
+  },
+  {
+    "id": "p_113",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🌕",
+    "satz": "Der Mon|d leuch|tet hell in der Nacht.",
+    "stimmt": true,
+    "aufloesung": "Ja, der Mon|d er|hell|t un|se|re dunk|le Nacht."
+  },
+  {
+    "id": "p_114",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🪐",
+    "satz": "Der Sa|turn träg|t ei|ne Müt|ze aus Wol|le.",
+    "stimmt": false,
+    "aufloesung": "Pla|ne|ten ha|ben Rin|ge, a|ber nie|mals war|me Müt|zen."
+  },
+  {
+    "id": "p_115",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🌌",
+    "satz": "Im Welt|all schwe|ben die As|tro|nau|ten schwe|re|los her|um.",
+    "stimmt": true,
+    "aufloesung": "Im Welt|raum gib|t es fast k|ei|ne Schwer|kraft."
+  },
+  {
+    "id": "p_116",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🛸",
+    "satz": "Ein Raum|schiff f|lieg|t mit bun|ten Luft|bal|lons.",
+    "stimmt": false,
+    "aufloesung": "Raum|schif|fe f|lie|gen mit Ra|ke|te|n|an|trie|b un|d oh|ne Bal|lons."
+  },
+  {
+    "id": "p_117",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🔭",
+    "satz": "Mit ei|nem Te|le|skop sieht man fer|ne S|ter|ne.",
+    "stimmt": true,
+    "aufloesung": "Das Te|le|skop hol|t fer|ne S|ter|ne ganz nah her|an."
+  },
+  {
+    "id": "p_118",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "🔭",
+    "satz": "Durch ein Te|le|skop kann man Pom|mes be|stel|len.",
+    "stimmt": false,
+    "aufloesung": "Ein Te|le|skop zeig|t S|ter|ne un|d k|ein war|mes Es|sen."
+  },
+  {
+    "id": "p_119",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "☄️",
+    "satz": "Ein Ko|met zieht ei|nen lan|gen Schweif hin|ter|her.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, die|ser Schweif leuch|tet hell im All."
+  },
+  {
+    "id": "p_120",
+    "stufe": "profi",
+    "thema": "Weltraum, Raketen und Planeten",
+    "bild": "☄️",
+    "satz": "Ko|me|ten bel|len laut wie klei|ne bun|te Hun|de.",
+    "stimmt": false,
+    "aufloesung": "Im Welt|all ist es völ|lig still un|d lei|se."
+  },
+  {
+    "id": "p_121",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🎒",
+    "satz": "Im Ran|zen lie|gen Hef|te un|d Stif|te.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, Schul|sa|chen ge|hö|ren in die Schul|ta|sche."
+  },
+  {
+    "id": "p_122",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "📏",
+    "satz": "Das Li|ne|a|l kann laut Mu|si|k spie|len.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, mit dem Li|ne|a|l zieht man Stri|che!"
+  },
+  {
+    "id": "p_123",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "⚽",
+    "satz": "Die Kin|der schie|ßen den Ball in|s Tor.",
+    "stimmt": true,
+    "aufloesung": "Ge|nau, so spiel|t man Fuß|ball!"
+  },
+  {
+    "id": "p_124",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🏊",
+    "satz": "Im Schwimm|ba|d tra|gen Fi|sche bun|te Schu|he.",
+    "stimmt": false,
+    "aufloesung": "Fi|sche tra|gen na|tür|lich ga|r k|ei|ne Schu|he."
+  },
+  {
+    "id": "p_125",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🚲",
+    "satz": "Mi|a fähr|t mit dem Fahr|ra|d schnell.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, Rad|fah|ren macht viel Spaß."
+  },
+  {
+    "id": "p_126",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🪁",
+    "satz": "Der Dra|chen schwimm|t tie|f im Was|ser.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, ein Dra|chen f|lieg|t am Him|mel!"
+  },
+  {
+    "id": "p_127",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🖍️",
+    "satz": "Mit bun|ten Fa|r|ben ma|len wir Bil|der.",
+    "stimmt": true,
+    "aufloesung": "Ge|nau, so ent|ste|hen tol|le Kunst|wer|ke!"
+  },
+  {
+    "id": "p_128",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "📚",
+    "satz": "Das di|cke Buch bell|t wie ein Hun|d.",
+    "stimmt": false,
+    "aufloesung": "Bü|cher bel|len nicht, man liest sie lei|se."
+  },
+  {
+    "id": "p_129",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "👟",
+    "satz": "In der Turn|hal|le tra|gen wir S|port|schu|he.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, S|port|schu|he scho|nen den Hal|len|bo|den."
+  },
+  {
+    "id": "p_130",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🎾",
+    "satz": "Der Ten|nis|ball schläft ge|müt|lich im Bet|t.",
+    "stimmt": false,
+    "aufloesung": "Ten|nis|bäl|le schla|fen nicht im wei|chen Bet|t."
+  },
+  {
+    "id": "p_131",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "⛺",
+    "satz": "Im Som|mer schla|fen wir im Zel|t.",
+    "stimmt": true,
+    "aufloesung": "Ge|nau, Zel|ten im Gar|ten ist toll!"
+  },
+  {
+    "id": "p_132",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🛹",
+    "satz": "Das S|kate|board f|lieg|t zu den S|ter|nen.",
+    "stimmt": false,
+    "aufloesung": "S|kate|boards rol|len si|cher auf dem Bo|den."
+  },
+  {
+    "id": "p_133",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "✂️",
+    "satz": "Mit der Sche|re schnei|den wir Pa|pier.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, ei|ne Sche|re schnei|det Pa|pier ganz leicht."
+  },
+  {
+    "id": "p_134",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🔔",
+    "satz": "Die Schul|glo|cke kocht ei|ne le|cke|re Sup|pe.",
+    "stimmt": false,
+    "aufloesung": "Die Glo|cke läu|tet nur zur Pau|se!"
+  },
+  {
+    "id": "p_135",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🏀",
+    "satz": "Der Bas|ket|ball f|lieg|t hoch in den Kor|b.",
+    "stimmt": true,
+    "aufloesung": "Tref|fer, ge|nau da ge|hör|t er hin|ein!"
+  },
+  {
+    "id": "p_136",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🛼",
+    "satz": "Roll|schu|he wach|sen an gro|ßen Bäu|men.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, Roll|schu|he kauf|t man im La|den!"
+  },
+  {
+    "id": "p_137",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🧩",
+    "satz": "Wir bau|en ein Puzz|le aus vie|len Tei|len.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, Puz|zeln macht zu|sam|men gro|ßen Spaß."
+  },
+  {
+    "id": "p_138",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🪀",
+    "satz": "Das Jo|jo friss|t ger|ne di|cke Äp|fel.",
+    "stimmt": false,
+    "aufloesung": "Spiel|zeu|ge ha|ben doch ga|r k|ei|nen Hun|ger!"
+  },
+  {
+    "id": "p_139",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🍎",
+    "satz": "In der Pau|se es|sen wir Obst.",
+    "stimmt": true,
+    "aufloesung": "Ge|nau, Äp|fel sin|d ge|sun|d un|d le|cke|r."
+  },
+  {
+    "id": "p_140",
+    "stufe": "profi",
+    "thema": "Schule, Freizeit und Sport",
+    "bild": "🖊️",
+    "satz": "Der Fül|ler tanz|t fröh|lich auf dem Dach.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, mit dem Fül|ler schrei|ben wir!"
+  },
+  {
+    "id": "p_141",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "☀️",
+    "satz": "Die Son|ne scheint war|m am Him|mel.",
+    "stimmt": true,
+    "aufloesung": "Die Son|ne wärm|t un|s je|den Tag."
+  },
+  {
+    "id": "p_142",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🌧️",
+    "satz": "Aus den Re|gen|wol|ken tropft sü|ße Li|mo|na|de.",
+    "stimmt": false,
+    "aufloesung": "Aus Wol|ken fäll|t na|tür|lich nur Was|ser."
+  },
+  {
+    "id": "p_143",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "❄️",
+    "satz": "Schnee ist weiß un|d sehr kal|t.",
+    "stimmt": true,
+    "aufloesung": "Schnee be|steht aus ge|fro|re|nem Was|ser."
+  },
+  {
+    "id": "p_144",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "⛄",
+    "satz": "Der Schnee|mann geht im Som|mer schwim|men.",
+    "stimmt": false,
+    "aufloesung": "In der war|men Son|ne schmilz|t Schnee."
+  },
+  {
+    "id": "p_145",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🍂",
+    "satz": "Im Herbs|t fal|len bun|te Blät|ter ab.",
+    "stimmt": true,
+    "aufloesung": "Vie|le Bäu|me ver|lie|ren im Herbs|t Blät|ter."
+  },
+  {
+    "id": "p_146",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🌳",
+    "satz": "An Bäu|men wach|sen bun|te war|me So|cken.",
+    "stimmt": false,
+    "aufloesung": "An Bäu|men wach|sen Blät|ter un|d Früch|te."
+  },
+  {
+    "id": "p_147",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🌸",
+    "satz": "Im Früh|ling b|lü|hen vie|le bun|te Blu|men.",
+    "stimmt": true,
+    "aufloesung": "Im Früh|ling er|wacht die bun|te Na|tur."
+  },
+  {
+    "id": "p_148",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🌈",
+    "satz": "Der Re|gen|bo|gen schmeck|t nach fri|scher Erd|bee|re.",
+    "stimmt": false,
+    "aufloesung": "Ein Re|gen|bo|gen be|steht nur aus Licht."
+  },
+  {
+    "id": "p_149",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "⚡",
+    "satz": "Bei ei|nem Ge|wit|ter blitz|t un|d don|ner|t es.",
+    "stimmt": true,
+    "aufloesung": "Blit|ze un|d Don|ner ge|hö|ren zum Ge|wit|ter."
+  },
+  {
+    "id": "p_150",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🍄",
+    "satz": "Pil|ze tra|gen klei|ne Hü|te ge|gen Re|gen.",
+    "stimmt": false,
+    "aufloesung": "Der o|be|re Teil heißt nur Hut."
+  },
+  {
+    "id": "p_151",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🐸",
+    "satz": "Ein Frosch quak|t laut am Teich.",
+    "stimmt": true,
+    "aufloesung": "Frösche le|ben ger|ne an Tei|chen."
+  },
+  {
+    "id": "p_152",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🐦",
+    "satz": "Vö|gel bau|en ih|re Nes|ter aus Scho|ko|la|de.",
+    "stimmt": false,
+    "aufloesung": "Vö|gel nut|zen Zwei|ge für ih|r Nest."
+  },
+  {
+    "id": "p_153",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "💨",
+    "satz": "Star|ker Win|d be|weg|t die ho|hen Bäu|me.",
+    "stimmt": true,
+    "aufloesung": "Win|d kann Äs|te kräf|tig hin un|d her|be|we|gen."
+  },
+  {
+    "id": "p_154",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🌻",
+    "satz": "Son|nen|blu|men sin|gen mor|gens ein lau|tes Lie|d.",
+    "stimmt": false,
+    "aufloesung": "Pflan|zen kön|nen ga|r k|ei|ne Lie|der sin|gen."
+  },
+  {
+    "id": "p_155",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🐻",
+    "satz": "Der Bär schläft im kal|ten Win|ter.",
+    "stimmt": true,
+    "aufloesung": "Bä|ren hal|ten ei|ne lan|ge Win|ter|ru|he."
+  },
+  {
+    "id": "p_156",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🌊",
+    "satz": "Im Meer schwim|men vie|le bun|te Au|tos.",
+    "stimmt": false,
+    "aufloesung": "Im Meer schwim|men Fi|sche un|d Wa|le."
+  },
+  {
+    "id": "p_157",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🦆",
+    "satz": "En|ten schwim|men ger|ne auf dem See.",
+    "stimmt": true,
+    "aufloesung": "En|ten pad|deln ge|schick|t durch das Was|ser."
+  },
+  {
+    "id": "p_158",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🌙",
+    "satz": "Der Mon|d ist aus gel|bem Kä|se.",
+    "stimmt": false,
+    "aufloesung": "Der Mon|d be|steht aus ech|tem Ge|stein."
+  },
+  {
+    "id": "p_159",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🐝",
+    "satz": "Bie|nen sam|meln sü|ßen Nek|ta|r von B|lü|ten.",
+    "stimmt": true,
+    "aufloesung": "Bie|nen ma|chen dar|aus le|cke|ren Ho|nig."
+  },
+  {
+    "id": "p_160",
+    "stufe": "profi",
+    "thema": "Natur, Wetter und Jahreszeiten",
+    "bild": "🌲",
+    "satz": "Tan|nen|bäu|me put|zen je|den Mor|gen ih|re Zäh|ne.",
+    "stimmt": false,
+    "aufloesung": "Bäu|me ha|ben na|tür|lich ga|r k|ei|ne Zäh|ne."
+  },
+  {
+    "id": "p_161",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🛏️",
+    "satz": "Im Bet|t schla|fen wir nachts tie|f.",
+    "stimmt": true,
+    "aufloesung": "Im Bet|t schla|fen wir wirk|lich nachts gut."
+  },
+  {
+    "id": "p_162",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🧦",
+    "satz": "Die So|cke schwimm|t in der Sup|pe.",
+    "stimmt": false,
+    "aufloesung": "So|cken ge|hö|ren an Fü|ße un|d nicht in|s Es|sen."
+  },
+  {
+    "id": "p_163",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🪥",
+    "satz": "Mit der Zahn|bürs|te put|zen wir Zäh|ne.",
+    "stimmt": true,
+    "aufloesung": "Zäh|ne|put|zen häl|t un|se|re Zäh|ne weiß un|d sau|ber."
+  },
+  {
+    "id": "p_164",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "📺",
+    "satz": "Der Fern|se|her kocht ei|ne war|me Sup|pe.",
+    "stimmt": false,
+    "aufloesung": "Ein Fern|se|her zeig|t Fil|me un|d kocht nicht."
+  },
+  {
+    "id": "p_165",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🥣",
+    "satz": "Im Müs|li sin|d Ha|fer|flo|cken un|d Milch.",
+    "stimmt": true,
+    "aufloesung": "Müs|li schmeck|t vie|len Kin|der|n mor|gens sehr le|cke|r."
+  },
+  {
+    "id": "p_166",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🛋️",
+    "satz": "Das So|fa bell|t laut an der Tür.",
+    "stimmt": false,
+    "aufloesung": "Ein So|fa kann na|tür|lich über|haup|t nicht bel|len."
+  },
+  {
+    "id": "p_167",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🚪",
+    "satz": "Die Haus|tür schließt man mit Schlüs|seln.",
+    "stimmt": true,
+    "aufloesung": "Mit dem Schlüs|sel sper|ren wir die Tür zu."
+  },
+  {
+    "id": "p_168",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "⏰",
+    "satz": "Der We|cke|r back|t ei|ne sü|ße Tor|te.",
+    "stimmt": false,
+    "aufloesung": "Ein We|cke|r klin|gel|t nur un|d back|t nichts."
+  },
+  {
+    "id": "p_169",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🧼",
+    "satz": "Die Sei|fe macht un|se|re Hän|de sau|ber.",
+    "stimmt": true,
+    "aufloesung": "Mit Sei|fe wa|schen wir al|len Schmutz ab."
+  },
+  {
+    "id": "p_170",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "👟",
+    "satz": "Die Schu|he wach|sen an ei|nem Baum.",
+    "stimmt": false,
+    "aufloesung": "Schu|he kauf|t man im Ge|schäft, nicht am Baum."
+  },
+  {
+    "id": "p_171",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🛁",
+    "satz": "In der Ba|de|wan|ne ist war|mes Was|ser.",
+    "stimmt": true,
+    "aufloesung": "Dar|in ba|den wir un|d wer|den blitz|blank sau|ber."
+  },
+  {
+    "id": "p_172",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🪟",
+    "satz": "Das Fens|ter f|lieg|t hoch zum Mon|d.",
+    "stimmt": false,
+    "aufloesung": "Fens|ter blei|ben fest in der Wan|d vom Haus."
+  },
+  {
+    "id": "p_173",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🥄",
+    "satz": "Mit dem Löf|fel es|sen wir Sup|pe.",
+    "stimmt": true,
+    "aufloesung": "Der Löf|fel hilft un|s beim Es|sen der Sup|pe."
+  },
+  {
+    "id": "p_174",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🧹",
+    "satz": "Der Be|sen liest ein di|ckes Buch.",
+    "stimmt": false,
+    "aufloesung": "Be|sen kön|nen ga|r nicht le|sen, son|dern nur keh|ren."
+  },
+  {
+    "id": "p_175",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "💡",
+    "satz": "Die Lam|pe s|pen|det am A|ben|d Licht.",
+    "stimmt": true,
+    "aufloesung": "Die Lam|pe macht das dunk|le Zim|mer wie|der hell."
+  },
+  {
+    "id": "p_176",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🍳",
+    "satz": "Die Pfan|ne schläft un|ter der De|cke.",
+    "stimmt": false,
+    "aufloesung": "Pfan|nen ste|hen in der Kü|che im Schrank."
+  },
+  {
+    "id": "p_177",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "👕",
+    "satz": "Das T-S|hir|t zieht man o|ben an.",
+    "stimmt": true,
+    "aufloesung": "Ein T-S|hir|t zie|hen wir über den Kopf an."
+  },
+  {
+    "id": "p_178",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🪑",
+    "satz": "Der Stuhl tanz|t lus|tig im Kreis.",
+    "stimmt": false,
+    "aufloesung": "Stüh|le ste|hen ru|hig am Tisch un|d tan|zen nicht."
+  },
+  {
+    "id": "p_179",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🚿",
+    "satz": "Die Du|sche spritz|t fri|sches Was|ser her|aus.",
+    "stimmt": true,
+    "aufloesung": "Un|ter der Du|sche ma|chen wir un|s sau|ber."
+  },
+  {
+    "id": "p_180",
+    "stufe": "profi",
+    "thema": "Zuhause und Alltag",
+    "bild": "🚰",
+    "satz": "Aus dem Was|ser|hahn fließt bun|te Li|mo|na|de.",
+    "stimmt": false,
+    "aufloesung": "Aus dem Hahn fließt im|mer nur fri|sches Was|ser."
+  },
+  {
+    "id": "p_181",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦕",
+    "satz": "Der gro|ße Bra|chio|sau|rus friss|t ger|ne grü|ne Blät|ter.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, die|ser Rie|se fraß nur Pflan|zen."
+  },
+  {
+    "id": "p_182",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🐸",
+    "satz": "Der Frosch|kö|nig putz|t sei|ne Zäh|ne mit Ketch|up.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, Frösche be|nut|zen doch k|ei|nen Ketch|up!"
+  },
+  {
+    "id": "p_183",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦖",
+    "satz": "Ein T-R|ex fähr|t mit dem S|kate|board.",
+    "stimmt": false,
+    "aufloesung": "Di|no|sau|ri|er hat|ten na|tür|lich ga|r k|ei|ne S|kate|boards."
+  },
+  {
+    "id": "p_184",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🐺",
+    "satz": "Der Wolf be|sucht die kran|ke Groß|mut|ter.",
+    "stimmt": true,
+    "aufloesung": "Ge|nau, so steht es im Mär|chen Rot|käpp|chen."
+  },
+  {
+    "id": "p_185",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🥚",
+    "satz": "Vie|le Di|no|sau|ri|er leg|ten da|mals ech|te Ei|er.",
+    "stimmt": true,
+    "aufloesung": "Stimm|t, Di|no|sau|ri|er|ba|by|s schlüpf|ten aus Ei|ern."
+  },
+  {
+    "id": "p_186",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "👸",
+    "satz": "Ra|pun|zel schnei|det ih|re lan|gen Haa|re ab.",
+    "stimmt": false,
+    "aufloesung": "N|ein, Ra|pun|zel läss|t ih|r lan|ge|s Haa|r her|un|ter."
+  },
+  {
+    "id": "p_187",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🧙‍♀️",
+    "satz": "Die He|xe wohnt im bun|ten P|fef|fer|ku|chen|haus.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, Hän|sel un|d Gre|tel fin|den die|ses Haus."
+  },
+  {
+    "id": "p_188",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦕",
+    "satz": "Der Di|no schläft in ei|nem ro|ten Bet|t.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, Di|no|sau|ri|er bau|ten sich k|ei|ne Bet|ten."
+  },
+  {
+    "id": "p_189",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🍎",
+    "satz": "Schnee|witt|chen back|t Piz|za für die Zwer|ge.",
+    "stimmt": false,
+    "aufloesung": "Lus|tig, a|ber Schnee|witt|chen back|te k|ei|ne Piz|za."
+  },
+  {
+    "id": "p_190",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🐷",
+    "satz": "Drei klei|ne Schwein|chen bau|en sich fes|te Häu|ser.",
+    "stimmt": true,
+    "aufloesung": "Ge|nau, sie schüt|zen sich vor dem Wolf."
+  },
+  {
+    "id": "p_191",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦴",
+    "satz": "For|scher fin|den heu|te al|te Kno|chen von Di|nos.",
+    "stimmt": true,
+    "aufloesung": "Ja, die|se Kno|chen nennt man Ver|stei|ne|run|gen."
+  },
+  {
+    "id": "p_192",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🤴",
+    "satz": "Der Prinz f|lieg|t mit ei|ner Ra|ke|te.",
+    "stimmt": false,
+    "aufloesung": "N|ein, der Prinz rei|tet auf ei|nem Pferd."
+  },
+  {
+    "id": "p_193",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦖",
+    "satz": "Der Di|no trink|t Saft mit ei|nem Stroh|hal|m.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, Di|nos tran|ken Was|ser aus dem See!"
+  },
+  {
+    "id": "p_194",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "👠",
+    "satz": "A|schen|put|tel ver|lier|t ih|ren glä|ser|nen Schuh auf Trep|pen.",
+    "stimmt": true,
+    "aufloesung": "Stimm|t, der Prinz fin|det den Schuh."
+  },
+  {
+    "id": "p_195",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦖",
+    "satz": "Der Ty|ran|no|sau|rus R|ex hat|te sehr scha|r|fe Zäh|ne.",
+    "stimmt": true,
+    "aufloesung": "Rich|tig, er wa|r ein ge|fähr|li|cher Fleisch|fres|ser."
+  },
+  {
+    "id": "p_196",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦕",
+    "satz": "Di|no|sau|ri|er tra|gen bun|te Bril|len beim Le|sen.",
+    "stimmt": false,
+    "aufloesung": "Ha|ha, Di|no|sau|ri|er konn|ten ga|r nicht le|sen!"
+  },
+  {
+    "id": "p_197",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🌿",
+    "satz": "Ei|ne Boh|nen|ran|ke wächst hoch in die Wol|ken.",
+    "stimmt": true,
+    "aufloesung": "Ge|nau, Jack klet|ter|t dar|an ganz weit hin|auf."
+  },
+  {
+    "id": "p_198",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🐺",
+    "satz": "Der bö|se Wolf tanz|t im Bal|let|t.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, Wöl|fe tan|zen nicht im Bal|let|t."
+  },
+  {
+    "id": "p_199",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦕",
+    "satz": "Ei|ni|ge Di|no|sau|ri|er wa|ren so groß wie Häu|ser.",
+    "stimmt": true,
+    "aufloesung": "Stimm|t, man|che Ar|ten wa|ren wirk|lich rie|sig."
+  },
+  {
+    "id": "p_200",
+    "stufe": "profi",
+    "thema": "Dinosaurier und Märchen",
+    "bild": "🦖",
+    "satz": "Ein Di|no te|le|fo|nier|t gern mit sei|ner O|ma.",
+    "stimmt": false,
+    "aufloesung": "Quatsch, da|mals gab es noch k|ei|ne Te|le|fo|ne!"
+  }
+]
